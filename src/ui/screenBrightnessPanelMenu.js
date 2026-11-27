@@ -19,6 +19,7 @@ const ScreenBrightnessPanelMenu = GObject.registerClass(
             /* Translators: The top bar button's name for screen readers, not the extension's name;
                translate it. */
             super._init(0.5, _('Adjust Display Brightness'));
+            this.add_style_class_name('brightness-indicator');
 
             this.add_child(
                 new St.Icon({

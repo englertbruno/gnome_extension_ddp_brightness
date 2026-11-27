@@ -98,6 +98,16 @@
     min-width: 16em;
 }
 
+/* The top bar button takes only the room its icon needs. */
+#panel .panel-button.brightness-indicator {
+    -natural-hpadding: 6px;
+    -minimum-hpadding: 4px;
+}
+
+#panel .panel-button.brightness-indicator .system-status-icon {
+    margin: 0;
+}
+
 /*
  * Less than Shell's padding for a quick slider's icon buttons, so that the row
  * with the link toggle is within two pixels of the other rows' height.

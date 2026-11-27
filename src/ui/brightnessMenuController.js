@@ -324,6 +324,9 @@ export default class BrightnessMenuController {
 
         const requestedFeatures = this.#optionalControls.getRequestedFeatures();
         const cancellable = new Gio.Cancellable();
+        if (this.#loadCancellable) {
+            this.#loadCancellable.cancel();
+        }
         this.#loadCancellable = cancellable;
         let result;
         try {
@@ -339,7 +342,8 @@ export default class BrightnessMenuController {
                 detectErrorText: error.message,
             };
         }
-        // requestRefresh() and destroy() cancel a scan they replace.
+        // A newer scan, requestRefresh(), a monitor change and destroy() cancel
+        // this scan; until then it is the one stored.
         if (cancellable.is_cancelled()) {
             return;
         }

@@ -395,9 +395,11 @@ export const DdcClient = GObject.registerClass(
         async #run(commandArgs, cancellable) {
             const ddcutil =
                 this.#settings.get_string(SETTINGS_KEYS.DDCUTIL_BINARY_PATH).trim() || 'ddcutil';
-            const argv = [ddcutil, ...parseExtraOptions(this.#settings), ...commandArgs];
+            const args = [...parseExtraOptions(this.#settings), ...commandArgs];
             // #runProcess() never rejects, so one command cannot block the rest.
-            const command = this.#commandTail.then(() => this.#runProcess(argv, cancellable));
+            const command = this.#commandTail.then(() =>
+                this.#runProcess(ddcutil, args, cancellable),
+            );
             this.#commandTail = command;
             const result = await command;
             if (cancellable.is_cancelled()) {
@@ -410,7 +412,7 @@ export const DdcClient = GObject.registerClass(
 
             if (this.#settings.get_boolean(SETTINGS_KEYS.VERBOSE_DEBUGGING)) {
                 const output = result.ok ? result.stdout : describeProcessFailure(result);
-                this.#logger.debug(`${argv.join(' ')}: ${output}`);
+                this.#logger.debug(`${[ddcutil, ...args].join(' ')}: ${output}`);
             }
             return result;
         }
@@ -421,11 +423,12 @@ export const DdcClient = GObject.registerClass(
          * runs beside it. The timeout and cancellation kill the process rather
          * than abandon it.
          *
-         * @param {string[]} argv - The ddcutil binary, its extra options and the command.
+         * @param {string} ddcutil - The program: the ddcutil-binary-path setting, or ddcutil.
+         * @param {string[]} args - Its extra options and the command.
          * @param {Gio.Cancellable} cancellable - Skips or kills the command.
          * @returns {Promise<ProcessResult>} Output and exit details.
          */
-        #runProcess(argv, cancellable) {
+        #runProcess(ddcutil, args, cancellable) {
             const result = {
                 ok: false,
                 stdout: '',
@@ -441,7 +444,7 @@ export const DdcClient = GObject.registerClass(
             let process;
             try {
                 process = Gio.Subprocess.new(
-                    argv,
+                    [ddcutil, ...args],
                     Gio.SubprocessFlags.STDOUT_PIPE | Gio.SubprocessFlags.STDERR_PIPE,
                 );
             } catch (error) {
