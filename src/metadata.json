@@ -1,0 +1,13 @@
+{
+    "description": "Control the brightness of external monitors over DDC/CI, from the top bar or Quick Settings.\n\n* A slider for each display, or one linked slider for all displays\n* Mouse-wheel adjustment and keyboard shortcuts\n* Optional contrast and RGB sliders, and built-in display control\n* Choose which monitors the extension controls\n\nRequires ddcutil and user access to I2C devices. You can copy logs and setup instructions to the clipboard.",
+    "name": "Adjust Display Brightness 2",
+    "settings-schema": "org.gnome.shell.extensions.gnome-extension-brightness",
+    "shell-version": ["50", "51"],
+    "url": "https://github.com/englertbruno/gnome_extension_ddp_brightness",
+    "uuid": "gnome-extension-brightness2@bruno.englert.gitlab.com",
+    "gettext-domain": "gnome-extension-brightness2@bruno.englert.gitlab.com",
+    "donations": {
+        "buymeacoffee": "brunoenglert"
+    },
+    "version": 2611262332
+}

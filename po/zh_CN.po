@@ -1,0 +1,710 @@
+# Machine translation, not yet reviewed by a native speaker. Corrections are welcome.
+# Simplified Chinese translation of gnome-extension-brightness2@bruno.englert.gitlab.com.
+# Copyright (C) 2021 Bruno Englert
+# This file is distributed under the same license as the gnome-extension-brightness2@bruno.englert.gitlab.com package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-extension-brightness2@bruno.englert.gitlab.com\n"
+"Report-Msgid-Bugs-To: https://github.com/englertbruno/"
+"gnome_extension_ddp_brightness/issues\n"
+"PO-Revision-Date: 2026-11-25 18:44+0100\n"
+"Last-Translator: Machine translation\n"
+"Language-Team: zh_CN\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Review-Status: machine\n"
+
+#: src/preferences/monitorSwitchesRow.js
+msgid "External monitors appear here after the extension detects them"
+msgstr "此扩展检测到外部显示器后，会在此处列出它们"
+
+#: src/preferences/monitorSwitchesRow.js
+msgid "No monitors detected yet"
+msgstr "尚未检测到显示器"
+
+#: src/preferences/preferencePages.js
+msgid "Add per-display controls for monitors that report contrast support"
+msgstr "为每台报告支持对比度调节的显示器添加对比度调节项"
+
+#: src/preferences/preferencePages.js
+msgid "Add per-display red, green, and blue controls when supported"
+msgstr "为每台支持的显示器添加红色、绿色和蓝色调节项"
+
+#. Translators: Quote the menu item as you translated it.
+#: src/preferences/preferencePages.js
+msgid "Add “Logs” to the brightness menu"
+msgstr "在亮度菜单中添加“日志”"
+
+#: src/preferences/preferencePages.js
+msgid "Allow 0% Brightness"
+msgstr "允许亮度为 0%"
+
+#. Translators: Keep the code in parentheses.
+#: src/preferences/preferencePages.js
+msgid "Alternative (0x6B)"
+msgstr "备用（0x6B）"
+
+#: src/preferences/preferencePages.js
+msgid "Appearance"
+msgstr "外观"
+
+#: src/preferences/preferencePages.js
+msgid "Automatic"
+msgstr "自动"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Automatic is recommended. It tries standard DDC/CI brightness (VCP 0x10), "
+"then alternative backlight control (VCP 0x6B)."
+msgstr ""
+"推荐使用“自动”。此模式会先尝试标准 DDC/CI 亮度控制（VCP 0x10），再尝试备用背"
+"光控制（VCP 0x6B）。"
+
+#: src/preferences/preferencePages.js
+msgid "Both shortcuts adjust all detected displays"
+msgstr "这两个快捷键都会调节所有已检测到的显示器"
+
+#: src/preferences/preferencePages.js
+msgid "Choose which external monitors the extension controls"
+msgstr "选择此扩展要控制哪些外部显示器"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Contrast support could not be checked because no compatible external display "
+"was available. Connect a monitor, then turn this option off and on to retry."
+msgstr ""
+"由于没有可用的兼容外部显示器，无法确认显示器是否支持对比度调节。请连接显示"
+"器，然后关闭并重新开启此选项以重试。"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Contrast support could not be checked. Turn this option off and on to retry."
+msgstr "无法确认显示器是否支持对比度调节。请关闭并重新开启此选项以重试。"
+
+#: src/preferences/preferencePages.js
+msgid "Control the built-in display alongside external monitors"
+msgstr "与外部显示器一起控制内置显示器"
+
+#: src/preferences/preferencePages.js
+msgid "Decrease brightness of all displays"
+msgstr "调低所有显示器亮度"
+
+#: src/preferences/preferencePages.js
+msgid "Detailed Logging"
+msgstr "详细日志"
+
+#. Translators: The title of a section of the preferences.
+#. Translators: The title of the menu's display controls, beside the button that
+#. links the displays.
+#: src/preferences/preferencePages.js src/ui/menu/brightnessMenuView.js
+msgid "Displays"
+msgstr "显示器"
+
+#: src/preferences/preferencePages.js
+msgid "External Monitors"
+msgstr "外部显示器"
+
+#: src/preferences/preferencePages.js
+msgid "External monitor brightness method"
+msgstr "外部显示器亮度调节方式"
+
+#: src/preferences/preferencePages.js
+msgid "External monitor update delay (ms)"
+msgstr "外部显示器调节延迟（毫秒）"
+
+#: src/preferences/preferencePages.js
+msgid "Extra Controls"
+msgstr "附加调节项"
+
+#: src/preferences/preferencePages.js
+msgid "Extra ddcutil options (optional)"
+msgstr "额外的 ddcutil 选项（可选）"
+
+#: src/preferences/preferencePages.js
+msgid "Include Built-In Display"
+msgstr "包含内置显示器"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Include ddcutil diagnostics in the troubleshooting log. They may contain "
+"monitor identifiers."
+msgstr "在故障排除日志中包含 ddcutil 诊断信息。其中可能含有显示器标识符。"
+
+#: src/preferences/preferencePages.js
+msgid "Increase brightness of all displays"
+msgstr "调高所有显示器亮度"
+
+#: src/preferences/preferencePages.js
+msgid "Indicator location"
+msgstr "指示器位置"
+
+#: src/preferences/preferencePages.js
+msgid "Keyboard Shortcuts"
+msgstr "键盘快捷键"
+
+#: src/preferences/preferencePages.js
+msgid "Keyboard and Mouse"
+msgstr "键盘和鼠标"
+
+#: src/preferences/preferencePages.js
+msgid "Link Displays"
+msgstr "显示器亮度联动"
+
+#. Translators: A menu item that opens the troubleshooting log.
+#: src/preferences/preferencePages.js src/ui/menu/brightnessMenuView.js
+msgid "Logs"
+msgstr "日志"
+
+#: src/preferences/preferencePages.js
+msgid "Monitor Communication"
+msgstr "显示器通信"
+
+#: src/preferences/preferencePages.js
+msgid "Mouse Wheel"
+msgstr "鼠标滚轮"
+
+#: src/preferences/preferencePages.js
+msgid "Mouse-wheel step (%)"
+msgstr "鼠标滚轮步长（%）"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"No compatible RGB controls were available on the last check. Turn this "
+"option off and on to check again."
+msgstr ""
+"上次检查时没有可用的兼容 RGB 调节功能。关闭并重新开启此选项即可重新检查。"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"No compatible contrast controls were available on the last check. Turn this "
+"option off and on to check again."
+msgstr ""
+"上次检查时没有可用的兼容对比度调节功能。关闭并重新开启此选项即可重新检查。"
+
+#: src/preferences/preferencePages.js
+msgid "Percentage points changed per shortcut press"
+msgstr "每按一次快捷键改变的百分点数"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Percentage points changed per wheel notch, on all displays. Touchpad "
+"scrolling is proportional."
+msgstr ""
+"滚轮每滚动一格时，所有显示器亮度变化的百分点数。使用触摸板时，亮度随滚动距离"
+"按比例变化。"
+
+#: src/preferences/preferencePages.js
+msgid "Query Sleeping Displays"
+msgstr "查询休眠中的显示器"
+
+#. Translators: Use the name that GNOME Shell's own translation gives
+#. Quick Settings.
+#: src/preferences/preferencePages.js
+msgid "Quick Settings"
+msgstr "快速设置"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"RGB support could not be checked because no compatible external display was "
+"available. Connect a monitor, then turn this option off and on to retry."
+msgstr ""
+"由于没有可用的兼容外部显示器，无法确认显示器是否支持 RGB 调节。请连接显示器，"
+"然后关闭并重新开启此选项以重试。"
+
+#: src/preferences/preferencePages.js
+msgid "RGB support could not be checked. Turn this option off and on to retry."
+msgstr "无法确认显示器是否支持 RGB 调节。请关闭并重新开启此选项以重试。"
+
+#: src/preferences/preferencePages.js
+msgid "Shortcut step (%)"
+msgstr "快捷键步长（%）"
+
+#: src/preferences/preferencePages.js
+msgid "Show Contrast Controls"
+msgstr "显示对比度调节项"
+
+#: src/preferences/preferencePages.js
+msgid "Show Log Menu Item"
+msgstr "显示日志菜单项"
+
+#: src/preferences/preferencePages.js
+msgid "Show On-Screen Feedback"
+msgstr "显示屏幕提示"
+
+#: src/preferences/preferencePages.js
+msgid "Show Percentages"
+msgstr "显示百分比"
+
+#: src/preferences/preferencePages.js
+msgid "Show RGB Controls"
+msgstr "显示 RGB 调节项"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Show a menu in the top bar, or brightness sliders and a menu tile in Quick "
+"Settings"
+msgstr "在顶栏显示一个菜单，或在快速设置中显示亮度滑块和一个菜单按钮"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Show extension feedback. GNOME may still show feedback for the built-in "
+"display."
+msgstr "显示此扩展的屏幕提示。GNOME 仍可能为内置显示器显示提示。"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Show one slider for all displays instead of one for each. Contrast and RGB "
+"controls are hidden while displays are linked."
+msgstr ""
+"为所有显示器只显示一个滑块，而不是每台显示器各一个。显示器联动时，对比度和 "
+"RGB 调节项将被隐藏。"
+
+#. Translators: The on-screen feedback is the popup that shows the level
+#. when brightness changes.
+#: src/preferences/preferencePages.js
+msgid "Show percentages beside sliders and in on-screen feedback"
+msgstr "在滑块旁和屏幕提示中显示百分比"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Skip the power-state check and query every monitor. Enable only when a "
+"working monitor is missing."
+msgstr ""
+"跳过电源状态检查，查询每台显示器。仅在某台正常工作的显示器未出现时启用。"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Some monitors turn the backlight off at 0% and may be difficult to recover"
+msgstr "部分显示器在 0% 时会关闭背光，之后可能难以恢复"
+
+#. Translators: Keep the code in parentheses.
+#: src/preferences/preferencePages.js
+msgid "Standard (0x10)"
+msgstr "标准（0x10）"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"The defaults work for most monitors. Change these only to diagnose "
+"compatibility or communication problems."
+msgstr "默认设置适用于大多数显示器。仅在诊断兼容性或通信问题时更改这些设置。"
+
+#. Translators: Use the name that GNOME Shell's own translation gives
+#. the top bar.
+#: src/preferences/preferencePages.js
+msgid "Top bar"
+msgstr "顶栏"
+
+#: src/preferences/preferencePages.js
+msgid "Troubleshooting"
+msgstr "故障排除"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Wait after the latest control change before sending it to the monitor. "
+"Higher values combine rapid changes into fewer commands but feel less "
+"immediate."
+msgstr ""
+"在最后一次调节后等待此时长，再将调节发送到显示器。数值越大，快速连续的调节会"
+"合并为越少的命令，但响应会显得越不及时。"
+
+#. Translators: Keep “ddcutil”, the name of a program.
+#: src/preferences/preferencePages.js
+msgid "ddcutil executable (default: ddcutil)"
+msgstr "ddcutil 可执行文件（默认：ddcutil）"
+
+#: src/preferences/rowBinders.js
+msgid "Another shortcut of this extension already uses these keys"
+msgstr "此扩展的另一个快捷键已在使用这些按键"
+
+#: src/preferences/rowBinders.js
+msgid ""
+"Invalid shell quoting. Close any open quotes or remove a trailing escape."
+msgstr "Shell 引号用法无效。请闭合未闭合的引号，或删除末尾的转义符。"
+
+#: src/preferences/shortcutWidget.js src/preferences/shortcutWidget.ui
+msgid "Enter the new shortcut"
+msgstr "输入新的快捷键"
+
+#: src/preferences/shortcutWidget.js
+msgid "Reserved or invalid binding"
+msgstr "保留或无效的组合键"
+
+#: src/preferences/shortcutWidget.ui
+msgid "Change Shortcut"
+msgstr "更改快捷键"
+
+#: src/preferences/shortcutWidget.ui
+msgid "Clear Shortcut"
+msgstr "清除快捷键"
+
+#. Shown in place of a keyboard shortcut when none is set.
+#: src/preferences/shortcutWidget.ui
+msgid "Disabled"
+msgstr "已禁用"
+
+#. Esc is the Escape key; name it as keyboards in your language label it.
+#: src/preferences/shortcutWidget.ui
+msgid "Press Esc to cancel"
+msgstr "按 Esc 以取消"
+
+#: src/preferences/shortcutWidget.ui
+msgid "Set Shortcut"
+msgstr "设置快捷键"
+
+#: src/runtime/brightnessRuntime.js
+msgid "Another extension already registered a shortcut with the same name"
+msgstr "另一个扩展已注册了同名的快捷键"
+
+#: src/runtime/brightnessRuntime.js
+msgid "Could not register a brightness shortcut"
+msgstr "无法注册亮度快捷键"
+
+#: src/ui/brightnessMenuController.js
+msgid "Could not change monitor setting"
+msgstr "无法更改显示器设置"
+
+#: src/ui/brightnessMenuController.js
+msgid "The display rejected the command"
+msgstr "显示器拒绝了该命令"
+
+#. Translators: A display's name and its brightness in the on-screen feedback,
+#. joined by a middle dot, such as “Dell · DP-1 · 70%”.
+#. Translators: A display's brand and where it is connected, joined by a middle dot, such
+#. as “Dell · DP-1”.
+#: src/ui/brightnessOsd.js src/ui/displayLabel.js
+#, javascript-format
+msgid "%1$s · %2$s"
+msgstr "%1$s · %2$s"
+
+#: src/ui/dialog/installDdcutilDialog.js src/ui/dialog/logDialog.js
+msgid "OK"
+msgstr "确定"
+
+#. Translators: Ctrl+C is the copy shortcut; name the keys as keyboards in your
+#. language label them.
+#: src/ui/dialog/installDdcutilDialog.js
+msgid "Select the text below and press Ctrl+C to copy it"
+msgstr "选中下方的文本并按 Ctrl+C 复制"
+
+#: src/ui/dialog/installDdcutilDialog.js
+msgid "ddcutil installation instructions"
+msgstr "ddcutil 安装说明"
+
+#: src/ui/dialog/installInstructions.js
+msgid "1) Install ddcutil"
+msgstr "1) 安装 ddcutil"
+
+#: src/ui/dialog/installInstructions.js
+msgid "2) Verify display access"
+msgstr "2) 验证能否访问显示器"
+
+#: src/ui/dialog/installInstructions.js
+msgid "3) Apply only the fixes indicated by the diagnostics"
+msgstr "3) 仅应用诊断结果所指出的修复"
+
+#. Translators: Keep "i2c", extraGroups and the file name unchanged.
+#: src/ui/dialog/installInstructions.js
+msgid "Add \"i2c\" to your user's extraGroups in configuration.nix."
+msgstr ""
+"在 configuration.nix 中，将 \"i2c\" 添加到您的用户账户的 extraGroups 中。"
+
+#. Translators: Keep pkgs.ddcutil, environment.systemPackages and the command after
+#. “run:” unchanged.
+#: src/ui/dialog/installInstructions.js
+msgid ""
+"Add pkgs.ddcutil to environment.systemPackages, then run: sudo nixos-rebuild "
+"switch"
+msgstr ""
+"将 pkgs.ddcutil 添加到 environment.systemPackages，然后运行：sudo nixos-"
+"rebuild switch"
+
+#. Translators: %s is the name of the Linux distribution.
+#: src/ui/dialog/installInstructions.js
+#, javascript-format
+msgid "Detected distro: %s"
+msgstr "检测到的发行版：%s"
+
+#. Translators: Keep the address unchanged.
+#: src/ui/dialog/installInstructions.js
+msgid "For distro-specific help: https://www.ddcutil.com/i2c_permissions/"
+msgstr "各发行版的具体帮助：https://www.ddcutil.com/i2c_permissions/"
+
+#. Translators: Keep “i2c-dev”, the name of a kernel module.
+#: src/ui/dialog/installInstructions.js
+msgid "If diagnostics report that i2c-dev is unavailable:"
+msgstr "如果诊断结果报告 i2c-dev 不可用："
+
+#. Translators: Keep “i2c”, the name of a user group, and “ddcutil”, the name of a
+#. program.
+#: src/ui/dialog/installInstructions.js
+msgid ""
+"If your distro uses the i2c group and ddcutil reports a permission error:"
+msgstr "如果您的发行版使用 i2c 用户组，并且 ddcutil 报告了权限错误："
+
+#. Translators: Keep ddcutil and the names of the package managers.
+#: src/ui/dialog/installInstructions.js
+msgid ""
+"Install ddcutil with your distro package manager (apt, dnf, pacman, zypper, "
+"…)."
+msgstr ""
+"使用您所用发行版的软件包管理器（apt、dnf、pacman、zypper 等）安装 ddcutil。"
+
+#: src/ui/dialog/installInstructions.js
+msgid "Log out and back in, or reboot, if display access is still blocked."
+msgstr "如果仍无法访问显示器，请登出后重新登录，或重启。"
+
+#: src/ui/dialog/installInstructions.js
+msgid "Recent distro packages normally install the required udev rules."
+msgstr "较新的发行版软件包通常会安装所需的 udev 规则。"
+
+#: src/ui/dialog/installInstructions.js
+msgid "Run the second command only if detection fails."
+msgstr "仅在检测失败时运行第二条命令。"
+
+#. Translators: Keep the command unchanged.
+#: src/ui/dialog/installInstructions.js
+msgid "Run: sudo nixos-rebuild switch"
+msgstr "运行：sudo nixos-rebuild switch"
+
+#. Translators: Keep the setting and the file name unchanged.
+#: src/ui/dialog/installInstructions.js
+msgid "Set hardware.i2c.enable = true in configuration.nix."
+msgstr "在 configuration.nix 中设置 hardware.i2c.enable = true。"
+
+#: src/ui/dialog/installInstructions.js
+msgid "Then log out and back in."
+msgstr "然后登出并重新登录。"
+
+#. Translators: Shown as the distribution when it has no name.
+#: src/ui/dialog/installInstructions.js
+msgid "Unknown"
+msgstr "未知"
+
+#: src/ui/dialog/logDialog.js
+msgid "Clear Log"
+msgstr "清除日志"
+
+#: src/ui/dialog/logDialog.js
+msgid "Extension log text"
+msgstr "扩展日志文本"
+
+#: src/ui/dialog/logDialog.js
+msgid "No log entries yet"
+msgstr "暂无日志条目"
+
+#. Translators: Ctrl+C is the copy shortcut; name the keys as keyboards in your
+#. language label them.
+#: src/ui/dialog/logDialog.js
+msgid ""
+"Select the log text and press Ctrl+C to copy it. Review monitor identifiers "
+"before sharing."
+msgstr "选中日志文本并按 Ctrl+C 复制。分享前请检查其中的显示器标识符。"
+
+#. Translators: The title of the extension's notifications, not the extension's name;
+#. translate it.
+#. Translators: The top bar button's name for screen readers, not the extension's name;
+#. translate it.
+#: src/ui/dialog/troubleshootingDialogManager.js
+#: src/ui/screenBrightnessPanelMenu.js
+msgid "Adjust Display Brightness"
+msgstr "调整显示器亮度"
+
+#. Translators: Keep the command in quotes unchanged.
+#: src/ui/dialog/troubleshootingDialogManager.js
+msgid "An extension action failed. Check \"journalctl /usr/bin/gnome-shell\"."
+msgstr ""
+"某项扩展操作失败。请运行“journalctl /usr/bin/gnome-shell”并查看其输出。"
+
+#. Translators: A monitor name followed by where it is connected.
+#: src/ui/displayLabel.js
+#, javascript-format
+msgid "%1$s (%2$s)"
+msgstr "%1$s（%2$s）"
+
+#. Translators: The name of a laptop's screen or another built-in display, shown above its
+#. controls and in the on-screen feedback. Screen readers also read it as %s in
+#. “Brightness for %s”.
+#: src/ui/displayLabel.js
+msgid "Built-in display"
+msgstr "内置显示器"
+
+#. Translators: Where a monitor is connected when its connector is unknown; %s is the number
+#. of its I2C bus. Keep “I2C”.
+#: src/ui/displayLabel.js
+#, javascript-format
+msgid "I2C bus %s"
+msgstr "I2C 总线 %s"
+
+#: src/ui/linkToggleButton.js
+msgid "Link displays"
+msgstr "显示器亮度联动"
+
+#. Translators: The title of the slider that sets every display while they are
+#. linked.
+#: src/ui/menu/brightnessMenuView.js
+#: src/ui/quickSettings/quickSettingsSliders.js
+msgid "All displays"
+msgstr "所有显示器"
+
+#: src/ui/menu/brightnessMenuView.js
+msgid "All monitors are hidden in Settings"
+msgstr "所有显示器均已在设置中隐藏"
+
+#: src/ui/menu/brightnessMenuView.js
+#: src/ui/quickSettings/quickSettingsSliders.js
+msgid "Brightness for all displays"
+msgstr "所有显示器的亮度"
+
+#: src/ui/menu/brightnessMenuView.js
+msgid "Could not detect monitors via ddcutil"
+msgstr "无法通过 ddcutil 检测显示器"
+
+#. Translators: %s is the error that ddcutil reported, in English.
+#: src/ui/menu/brightnessMenuView.js
+#, javascript-format
+msgid "Could not detect monitors: %s"
+msgstr "无法检测显示器：%s"
+
+#: src/ui/menu/brightnessMenuView.js
+msgid "Loading displays…"
+msgstr "正在检测显示器…"
+
+#: src/ui/menu/brightnessMenuView.js
+msgid "No monitors detected"
+msgstr "未检测到显示器"
+
+#: src/ui/menu/brightnessMenuView.js
+msgid "Reload Displays"
+msgstr "重新检测显示器"
+
+#. Translators: A menu item that opens the extension's preferences.
+#: src/ui/menu/brightnessMenuView.js
+msgid "Settings"
+msgstr "设置"
+
+#. Translators: Keep “ddcutil”, the name of a program.
+#: src/ui/menu/brightnessMenuView.js
+msgid "ddcutil executable not found"
+msgstr "未找到 ddcutil 可执行文件"
+
+#. Translators: A name for screen readers; %s is the display's accessible name, such as
+#. “DELL U2723QE (DP-1)”.
+#: src/ui/menu/sliderBuilder.js
+#, javascript-format
+msgid "Blue level for %s"
+msgstr "%s 的蓝色级别"
+
+#. Translators: A name for screen readers; %s is the display's accessible name, such as
+#. “DELL U2723QE (DP-1)”.
+#: src/ui/menu/sliderBuilder.js src/ui/quickSettings/quickSettingsSliders.js
+#, javascript-format
+msgid "Brightness for %s"
+msgstr "%s 的亮度"
+
+#. Translators: A name for screen readers; %s is the display's accessible name, such as
+#. “DELL U2723QE (DP-1)”.
+#: src/ui/menu/sliderBuilder.js
+#, javascript-format
+msgid "Contrast for %s"
+msgstr "%s 的对比度"
+
+#. Translators: A name for screen readers; %s is the display's accessible name, such as
+#. “DELL U2723QE (DP-1)”.
+#: src/ui/menu/sliderBuilder.js
+#, javascript-format
+msgid "Green level for %s"
+msgstr "%s 的绿色级别"
+
+#. Translators: A name for screen readers; %s is the display's accessible name, such as
+#. “DELL U2723QE (DP-1)”.
+#: src/ui/menu/sliderBuilder.js
+#, javascript-format
+msgid "Red level for %s"
+msgstr "%s 的红色级别"
+
+#: src/ui/optionalControls.js
+msgid "Contrast controls unavailable"
+msgstr "对比度调节不可用"
+
+#: src/ui/optionalControls.js
+msgid "Could not check RGB controls"
+msgstr "无法检查 RGB 调节功能"
+
+#: src/ui/optionalControls.js
+msgid "Could not check contrast controls"
+msgstr "无法检查对比度调节功能"
+
+#: src/ui/optionalControls.js
+msgid "Monitor controls could not be checked"
+msgstr "无法检查显示器的调节功能"
+
+#: src/ui/optionalControls.js
+msgid "No compatible external display was available to check RGB controls"
+msgstr "没有可用的兼容外部显示器，无法检查 RGB 调节功能"
+
+#: src/ui/optionalControls.js
+msgid "No compatible external display was available to check contrast controls"
+msgstr "没有可用的兼容外部显示器，无法检查对比度调节功能"
+
+#: src/ui/optionalControls.js
+msgid "RGB controls unavailable"
+msgstr "RGB 调节不可用"
+
+#: src/ui/optionalControls.js
+msgid ""
+"The extension could not find compatible contrast controls on any detected "
+"monitor"
+msgstr "此扩展未能在任何已检测到的显示器上找到兼容的对比度调节功能"
+
+#: src/ui/optionalControls.js
+msgid ""
+"The extension could not find compatible red, green, or blue controls on any "
+"detected monitor"
+msgstr "此扩展未能在任何已检测到的显示器上找到兼容的红色、绿色或蓝色调节功能"
+
+#: src/ui/quickSettings/screenBrightnessSystemIndicator.js
+msgid "Display Brightness"
+msgstr "显示器亮度"
+
+#. Translators: The subtitle of the Quick Settings tile.
+#: src/ui/quickSettings/screenBrightnessSystemIndicator.js
+msgid "Monitor controls"
+msgstr "显示器调节"
+
+#. Translators: A level in percent, such as “70%”, beside a slider and in the on-screen
+#. feedback.
+#: src/ui/slider/formatPercent.js
+#, javascript-format
+msgid "%d%%"
+msgstr "%d%%"
+
+#~ msgid "Check the GNOME Shell log for details"
+#~ msgstr "请查看 GNOME Shell 日志了解详情"
+
+#~ msgid "Could not add the brightness controls to Quick Settings"
+#~ msgstr "无法将亮度调节项添加到快速设置"
+
+#~ msgid "Could not add the brightness controls to the top bar"
+#~ msgstr "无法将亮度调节项添加到顶栏"
+
+#~ msgid "No compatible brightness controls detected"
+#~ msgstr "未检测到兼容的亮度调节功能"
+
+#~ msgid "Selectable text"
+#~ msgstr "可选择的文本"
+
+#~ msgid "Show Monitor Names"
+#~ msgstr "标注显示器名称"
+
+#~ msgid ""
+#~ "Show each display's name on its controls and in the on-screen feedback"
+#~ msgstr "在每台显示器的调节项上和屏幕提示中显示该显示器的名称"
+
+#~ msgid ""
+#~ "The existing indicator remains active. Check the GNOME Shell log for "
+#~ "details."
+#~ msgstr "现有的指示器仍然可用。请查看 GNOME Shell 日志了解详情。"

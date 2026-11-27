@@ -1,0 +1,768 @@
+# Machine translation, not yet reviewed by a native speaker. Corrections are welcome.
+# Italian translation of gnome-extension-brightness2@bruno.englert.gitlab.com.
+# Copyright (C) 2021 Bruno Englert
+# This file is distributed under the same license as the gnome-extension-brightness2@bruno.englert.gitlab.com package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-extension-brightness2@bruno.englert.gitlab.com\n"
+"Report-Msgid-Bugs-To: https://github.com/englertbruno/"
+"gnome_extension_ddp_brightness/issues\n"
+"PO-Revision-Date: 2026-11-25 19:30+0000\n"
+"Last-Translator: Machine translation\n"
+"Language-Team: it\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Review-Status: machine\n"
+
+#: src/preferences/monitorSwitchesRow.js
+msgid "External monitors appear here after the extension detects them"
+msgstr "I monitor esterni compaiono qui dopo che l'estensione li ha rilevati"
+
+#: src/preferences/monitorSwitchesRow.js
+msgid "No monitors detected yet"
+msgstr "Ancora nessun monitor rilevato"
+
+#: src/preferences/preferencePages.js
+msgid "Add per-display controls for monitors that report contrast support"
+msgstr ""
+"Aggiunge un controllo del contrasto per ogni monitor che dichiara di "
+"supportarlo"
+
+#: src/preferences/preferencePages.js
+msgid "Add per-display red, green, and blue controls when supported"
+msgstr ""
+"Aggiunge controlli per rosso, verde e blu a ogni schermo che li supporta"
+
+#. Translators: Quote the menu item as you translated it.
+#: src/preferences/preferencePages.js
+msgid "Add “Logs” to the brightness menu"
+msgstr "Aggiunge «Registri» al menù della luminosità"
+
+#: src/preferences/preferencePages.js
+msgid "Allow 0% Brightness"
+msgstr "Consenti luminosità allo 0%"
+
+#. Translators: Keep the code in parentheses.
+#: src/preferences/preferencePages.js
+msgid "Alternative (0x6B)"
+msgstr "Alternativo (0x6B)"
+
+#: src/preferences/preferencePages.js
+msgid "Appearance"
+msgstr "Aspetto"
+
+#: src/preferences/preferencePages.js
+msgid "Automatic"
+msgstr "Automatico"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Automatic is recommended. It tries standard DDC/CI brightness (VCP 0x10), "
+"then alternative backlight control (VCP 0x6B)."
+msgstr ""
+"Si consiglia la modalità «Automatico», che prova prima il controllo standard "
+"della luminosità via DDC/CI (VCP 0x10), poi il controllo alternativo della "
+"retroilluminazione (VCP 0x6B)."
+
+#: src/preferences/preferencePages.js
+msgid "Both shortcuts adjust all detected displays"
+msgstr "Entrambe le scorciatoie regolano tutti gli schermi rilevati"
+
+#: src/preferences/preferencePages.js
+msgid "Choose which external monitors the extension controls"
+msgstr "Scegliere quali monitor esterni controlla l'estensione"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Contrast support could not be checked because no compatible external display "
+"was available. Connect a monitor, then turn this option off and on to retry."
+msgstr ""
+"Impossibile verificare il supporto del contrasto perché non era disponibile "
+"alcuno schermo esterno compatibile. Collegare un monitor, quindi disattivare "
+"e riattivare questa opzione per riprovare."
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Contrast support could not be checked. Turn this option off and on to retry."
+msgstr ""
+"Impossibile verificare il supporto del contrasto. Disattivare e riattivare "
+"questa opzione per riprovare."
+
+#: src/preferences/preferencePages.js
+msgid "Control the built-in display alongside external monitors"
+msgstr "Controlla lo schermo integrato insieme ai monitor esterni"
+
+#: src/preferences/preferencePages.js
+msgid "Decrease brightness of all displays"
+msgstr "Diminuisci luminosità di tutti gli schermi"
+
+#: src/preferences/preferencePages.js
+msgid "Detailed Logging"
+msgstr "Registro dettagliato"
+
+#. Translators: The title of a section of the preferences.
+#. Translators: The title of the menu's display controls, beside the button that
+#. links the displays.
+#: src/preferences/preferencePages.js src/ui/menu/brightnessMenuView.js
+msgid "Displays"
+msgstr "Schermi"
+
+#: src/preferences/preferencePages.js
+msgid "External Monitors"
+msgstr "Monitor esterni"
+
+#: src/preferences/preferencePages.js
+msgid "External monitor brightness method"
+msgstr "Metodo per la luminosità dei monitor esterni"
+
+#: src/preferences/preferencePages.js
+msgid "External monitor update delay (ms)"
+msgstr "Ritardo di aggiornamento dei monitor esterni (ms)"
+
+#: src/preferences/preferencePages.js
+msgid "Extra Controls"
+msgstr "Controlli aggiuntivi"
+
+#: src/preferences/preferencePages.js
+msgid "Extra ddcutil options (optional)"
+msgstr "Opzioni aggiuntive di ddcutil (facoltative)"
+
+#: src/preferences/preferencePages.js
+msgid "Include Built-In Display"
+msgstr "Includi schermo integrato"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Include ddcutil diagnostics in the troubleshooting log. They may contain "
+"monitor identifiers."
+msgstr ""
+"Include la diagnostica di ddcutil nel registro di diagnostica. Può contenere "
+"identificativi dei monitor."
+
+#: src/preferences/preferencePages.js
+msgid "Increase brightness of all displays"
+msgstr "Aumenta luminosità di tutti gli schermi"
+
+#: src/preferences/preferencePages.js
+msgid "Indicator location"
+msgstr "Posizione dell'indicatore"
+
+#: src/preferences/preferencePages.js
+msgid "Keyboard Shortcuts"
+msgstr "Scorciatoie da tastiera"
+
+#: src/preferences/preferencePages.js
+msgid "Keyboard and Mouse"
+msgstr "Tastiera e mouse"
+
+#: src/preferences/preferencePages.js
+msgid "Link Displays"
+msgstr "Collega schermi"
+
+#. Translators: A menu item that opens the troubleshooting log.
+#: src/preferences/preferencePages.js src/ui/menu/brightnessMenuView.js
+msgid "Logs"
+msgstr "Registri"
+
+#: src/preferences/preferencePages.js
+msgid "Monitor Communication"
+msgstr "Comunicazione con i monitor"
+
+#: src/preferences/preferencePages.js
+msgid "Mouse Wheel"
+msgstr "Rotellina del mouse"
+
+#: src/preferences/preferencePages.js
+msgid "Mouse-wheel step (%)"
+msgstr "Incremento rotellina del mouse (%)"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"No compatible RGB controls were available on the last check. Turn this "
+"option off and on to check again."
+msgstr ""
+"All'ultima verifica non era disponibile alcun controllo RGB compatibile. "
+"Disattivare e riattivare questa opzione per eseguire una nuova verifica."
+
+#: src/preferences/preferencePages.js
+msgid ""
+"No compatible contrast controls were available on the last check. Turn this "
+"option off and on to check again."
+msgstr ""
+"All'ultima verifica non era disponibile alcun controllo del contrasto "
+"compatibile. Disattivare e riattivare questa opzione per eseguire una nuova "
+"verifica."
+
+#: src/preferences/preferencePages.js
+msgid "Percentage points changed per shortcut press"
+msgstr "Punti percentuali modificati a ogni pressione della scorciatoia"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Percentage points changed per wheel notch, on all displays. Touchpad "
+"scrolling is proportional."
+msgstr ""
+"Punti percentuali modificati per ogni scatto della rotellina, su tutti gli "
+"schermi. Lo scorrimento con il touchpad è proporzionale."
+
+#: src/preferences/preferencePages.js
+msgid "Query Sleeping Displays"
+msgstr "Interroga schermi in standby"
+
+#. Translators: Use the name that GNOME Shell's own translation gives
+#. Quick Settings.
+#: src/preferences/preferencePages.js
+msgid "Quick Settings"
+msgstr "Impostazioni rapide"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"RGB support could not be checked because no compatible external display was "
+"available. Connect a monitor, then turn this option off and on to retry."
+msgstr ""
+"Impossibile verificare il supporto RGB perché non era disponibile alcuno "
+"schermo esterno compatibile. Collegare un monitor, quindi disattivare e "
+"riattivare questa opzione per riprovare."
+
+#: src/preferences/preferencePages.js
+msgid "RGB support could not be checked. Turn this option off and on to retry."
+msgstr ""
+"Impossibile verificare il supporto RGB. Disattivare e riattivare questa "
+"opzione per riprovare."
+
+#: src/preferences/preferencePages.js
+msgid "Shortcut step (%)"
+msgstr "Incremento scorciatoia (%)"
+
+#: src/preferences/preferencePages.js
+msgid "Show Contrast Controls"
+msgstr "Mostra controlli del contrasto"
+
+#: src/preferences/preferencePages.js
+msgid "Show Log Menu Item"
+msgstr "Mostra l'accesso al registro nel menù"
+
+#: src/preferences/preferencePages.js
+msgid "Show On-Screen Feedback"
+msgstr "Mostra indicazione a schermo"
+
+#: src/preferences/preferencePages.js
+msgid "Show Percentages"
+msgstr "Mostra percentuali"
+
+#: src/preferences/preferencePages.js
+msgid "Show RGB Controls"
+msgstr "Mostra controlli RGB"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Show a menu in the top bar, or brightness sliders and a menu tile in Quick "
+"Settings"
+msgstr ""
+"Mostra un menù nella barra superiore, oppure cursori della luminosità e un "
+"pulsante con menù nelle impostazioni rapide"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Show extension feedback. GNOME may still show feedback for the built-in "
+"display."
+msgstr ""
+"Mostra l'indicazione dell'estensione. GNOME potrebbe comunque mostrare "
+"un'indicazione per lo schermo integrato."
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Show one slider for all displays instead of one for each. Contrast and RGB "
+"controls are hidden while displays are linked."
+msgstr ""
+"Mostra un solo cursore per tutti gli schermi invece di uno per ciascuno. I "
+"controlli del contrasto e quelli RGB sono nascosti mentre gli schermi sono "
+"collegati."
+
+#. Translators: The on-screen feedback is the popup that shows the level
+#. when brightness changes.
+#: src/preferences/preferencePages.js
+msgid "Show percentages beside sliders and in on-screen feedback"
+msgstr "Mostra le percentuali accanto ai cursori e nell'indicazione a schermo"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Skip the power-state check and query every monitor. Enable only when a "
+"working monitor is missing."
+msgstr ""
+"Salta il controllo dello stato di alimentazione e interroga tutti i monitor. "
+"Abilitare solo se un monitor funzionante non viene rilevato."
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Some monitors turn the backlight off at 0% and may be difficult to recover"
+msgstr ""
+"Alcuni monitor spengono la retroilluminazione allo 0% e potrebbe essere "
+"difficile ripristinare l'immagine"
+
+#. Translators: Keep the code in parentheses.
+#: src/preferences/preferencePages.js
+msgid "Standard (0x10)"
+msgstr "Standard (0x10)"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"The defaults work for most monitors. Change these only to diagnose "
+"compatibility or communication problems."
+msgstr ""
+"I valori predefiniti funzionano con la maggior parte dei monitor. "
+"Modificarli solo per diagnosticare problemi di compatibilità o di "
+"comunicazione."
+
+#. Translators: Use the name that GNOME Shell's own translation gives
+#. the top bar.
+#: src/preferences/preferencePages.js
+msgid "Top bar"
+msgstr "Barra superiore"
+
+#: src/preferences/preferencePages.js
+msgid "Troubleshooting"
+msgstr "Risoluzione dei problemi"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Wait after the latest control change before sending it to the monitor. "
+"Higher values combine rapid changes into fewer commands but feel less "
+"immediate."
+msgstr ""
+"Attende dopo l'ultima modifica di un controllo prima di inviarla al monitor. "
+"Valori più alti raggruppano le modifiche rapide in meno comandi, ma la "
+"risposta è meno immediata."
+
+#. Translators: Keep “ddcutil”, the name of a program.
+#: src/preferences/preferencePages.js
+msgid "ddcutil executable (default: ddcutil)"
+msgstr "Eseguibile di ddcutil (predefinito: ddcutil)"
+
+#: src/preferences/rowBinders.js
+msgid "Another shortcut of this extension already uses these keys"
+msgstr "Un'altra scorciatoia di questa estensione usa già questi tasti"
+
+#: src/preferences/rowBinders.js
+msgid ""
+"Invalid shell quoting. Close any open quotes or remove a trailing escape."
+msgstr ""
+"Uso non valido delle virgolette nella shell. Chiudere le virgolette rimaste "
+"aperte o rimuovere il carattere di escape finale."
+
+#: src/preferences/shortcutWidget.js src/preferences/shortcutWidget.ui
+msgid "Enter the new shortcut"
+msgstr "Inserire la nuova scorciatoia"
+
+#: src/preferences/shortcutWidget.js
+msgid "Reserved or invalid binding"
+msgstr "Combinazione riservata o non valida"
+
+#: src/preferences/shortcutWidget.ui
+msgid "Change Shortcut"
+msgstr "Cambia scorciatoia"
+
+#: src/preferences/shortcutWidget.ui
+msgid "Clear Shortcut"
+msgstr "Rimuovi scorciatoia"
+
+#. Shown in place of a keyboard shortcut when none is set.
+#: src/preferences/shortcutWidget.ui
+msgid "Disabled"
+msgstr "Disabilitato"
+
+#. Esc is the Escape key; name it as keyboards in your language label it.
+#: src/preferences/shortcutWidget.ui
+msgid "Press Esc to cancel"
+msgstr "Premere Esc per annullare"
+
+#: src/preferences/shortcutWidget.ui
+msgid "Set Shortcut"
+msgstr "Imposta scorciatoia"
+
+#: src/runtime/brightnessRuntime.js
+msgid "Another extension already registered a shortcut with the same name"
+msgstr ""
+"Un'altra estensione ha già registrato una scorciatoia con lo stesso nome"
+
+#: src/runtime/brightnessRuntime.js
+msgid "Could not register a brightness shortcut"
+msgstr "Impossibile registrare una scorciatoia per la luminosità"
+
+#: src/ui/brightnessMenuController.js
+msgid "Could not change monitor setting"
+msgstr "Impossibile modificare l'impostazione del monitor"
+
+#: src/ui/brightnessMenuController.js
+msgid "The display rejected the command"
+msgstr "Lo schermo ha rifiutato il comando"
+
+#. Translators: A display's name and its brightness in the on-screen feedback,
+#. joined by a middle dot, such as “Dell · DP-1 · 70%”.
+#. Translators: A display's brand and where it is connected, joined by a middle dot, such
+#. as “Dell · DP-1”.
+#: src/ui/brightnessOsd.js src/ui/displayLabel.js
+#, javascript-format
+msgid "%1$s · %2$s"
+msgstr "%1$s · %2$s"
+
+#: src/ui/dialog/installDdcutilDialog.js src/ui/dialog/logDialog.js
+msgid "OK"
+msgstr "OK"
+
+#. Translators: Ctrl+C is the copy shortcut; name the keys as keyboards in your
+#. language label them.
+#: src/ui/dialog/installDdcutilDialog.js
+msgid "Select the text below and press Ctrl+C to copy it"
+msgstr "Selezionare il testo sottostante e premere Ctrl+C per copiarlo"
+
+#: src/ui/dialog/installDdcutilDialog.js
+msgid "ddcutil installation instructions"
+msgstr "Istruzioni per l'installazione di ddcutil"
+
+#: src/ui/dialog/installInstructions.js
+msgid "1) Install ddcutil"
+msgstr "1) Installare ddcutil"
+
+#: src/ui/dialog/installInstructions.js
+msgid "2) Verify display access"
+msgstr "2) Verificare l'accesso agli schermi"
+
+#: src/ui/dialog/installInstructions.js
+msgid "3) Apply only the fixes indicated by the diagnostics"
+msgstr "3) Applicare solo le correzioni indicate dalla diagnostica"
+
+#. Translators: Keep "i2c", extraGroups and the file name unchanged.
+#: src/ui/dialog/installInstructions.js
+msgid "Add \"i2c\" to your user's extraGroups in configuration.nix."
+msgstr ""
+"In configuration.nix, aggiungere \"i2c\" all'elenco extraGroups del proprio "
+"account utente."
+
+#. Translators: Keep pkgs.ddcutil, environment.systemPackages and the command after
+#. “run:” unchanged.
+#: src/ui/dialog/installInstructions.js
+msgid ""
+"Add pkgs.ddcutil to environment.systemPackages, then run: sudo nixos-rebuild "
+"switch"
+msgstr ""
+"Aggiungere pkgs.ddcutil a environment.systemPackages, quindi eseguire: sudo "
+"nixos-rebuild switch"
+
+#. Translators: %s is the name of the Linux distribution.
+#: src/ui/dialog/installInstructions.js
+#, javascript-format
+msgid "Detected distro: %s"
+msgstr "Distribuzione rilevata: %s"
+
+#. Translators: Keep the address unchanged.
+#: src/ui/dialog/installInstructions.js
+msgid "For distro-specific help: https://www.ddcutil.com/i2c_permissions/"
+msgstr ""
+"Aiuto specifico per ogni distribuzione: https://www.ddcutil.com/"
+"i2c_permissions/"
+
+#. Translators: Keep “i2c-dev”, the name of a kernel module.
+#: src/ui/dialog/installInstructions.js
+msgid "If diagnostics report that i2c-dev is unavailable:"
+msgstr "Se la diagnostica indica che i2c-dev non è disponibile:"
+
+#. Translators: Keep “i2c”, the name of a user group, and “ddcutil”, the name of a
+#. program.
+#: src/ui/dialog/installInstructions.js
+msgid ""
+"If your distro uses the i2c group and ddcutil reports a permission error:"
+msgstr ""
+"Se la distribuzione usa il gruppo i2c e ddcutil segnala un errore di "
+"permessi:"
+
+#. Translators: Keep ddcutil and the names of the package managers.
+#: src/ui/dialog/installInstructions.js
+msgid ""
+"Install ddcutil with your distro package manager (apt, dnf, pacman, zypper, "
+"…)."
+msgstr ""
+"Installare ddcutil con il gestore di pacchetti della propria distribuzione "
+"(apt, dnf, pacman, zypper, ecc.)."
+
+#: src/ui/dialog/installInstructions.js
+msgid "Log out and back in, or reboot, if display access is still blocked."
+msgstr ""
+"Se l'accesso agli schermi è ancora bloccato, terminare la sessione e "
+"accedere di nuovo, oppure riavviare il computer."
+
+#: src/ui/dialog/installInstructions.js
+msgid "Recent distro packages normally install the required udev rules."
+msgstr ""
+"I pacchetti recenti delle distribuzioni installano normalmente le regole "
+"udev necessarie."
+
+#: src/ui/dialog/installInstructions.js
+msgid "Run the second command only if detection fails."
+msgstr "Eseguire il secondo comando solo se il rilevamento non riesce."
+
+#. Translators: Keep the command unchanged.
+#: src/ui/dialog/installInstructions.js
+msgid "Run: sudo nixos-rebuild switch"
+msgstr "Eseguire: sudo nixos-rebuild switch"
+
+#. Translators: Keep the setting and the file name unchanged.
+#: src/ui/dialog/installInstructions.js
+msgid "Set hardware.i2c.enable = true in configuration.nix."
+msgstr "Impostare hardware.i2c.enable = true in configuration.nix."
+
+#: src/ui/dialog/installInstructions.js
+msgid "Then log out and back in."
+msgstr "Quindi terminare la sessione e accedere di nuovo."
+
+#. Translators: Shown as the distribution when it has no name.
+#: src/ui/dialog/installInstructions.js
+msgid "Unknown"
+msgstr "Sconosciuta"
+
+#: src/ui/dialog/logDialog.js
+msgid "Clear Log"
+msgstr "Pulisci registro"
+
+#: src/ui/dialog/logDialog.js
+msgid "Extension log text"
+msgstr "Testo del registro dell'estensione"
+
+#: src/ui/dialog/logDialog.js
+msgid "No log entries yet"
+msgstr "Ancora nessuna voce nel registro"
+
+#. Translators: Ctrl+C is the copy shortcut; name the keys as keyboards in your
+#. language label them.
+#: src/ui/dialog/logDialog.js
+msgid ""
+"Select the log text and press Ctrl+C to copy it. Review monitor identifiers "
+"before sharing."
+msgstr ""
+"Selezionare il testo del registro e premere Ctrl+C per copiarlo. Controllare "
+"gli identificativi dei monitor prima di condividerlo."
+
+#. Translators: The title of the extension's notifications, not the extension's name;
+#. translate it.
+#. Translators: The top bar button's name for screen readers, not the extension's name;
+#. translate it.
+#: src/ui/dialog/troubleshootingDialogManager.js
+#: src/ui/screenBrightnessPanelMenu.js
+msgid "Adjust Display Brightness"
+msgstr "Regola luminosità schermo"
+
+#. Translators: Keep the command in quotes unchanged.
+#: src/ui/dialog/troubleshootingDialogManager.js
+msgid "An extension action failed. Check \"journalctl /usr/bin/gnome-shell\"."
+msgstr ""
+"Un'azione dell'estensione non è riuscita. Consultare il registro con "
+"\"journalctl /usr/bin/gnome-shell\"."
+
+#. Translators: A monitor name followed by where it is connected.
+#: src/ui/displayLabel.js
+#, javascript-format
+msgid "%1$s (%2$s)"
+msgstr "%1$s (%2$s)"
+
+#. Translators: The name of a laptop's screen or another built-in display, shown above its
+#. controls and in the on-screen feedback. Screen readers also read it as %s in
+#. “Brightness for %s”.
+#: src/ui/displayLabel.js
+msgid "Built-in display"
+msgstr "Schermo integrato"
+
+#. Translators: Where a monitor is connected when its connector is unknown; %s is the number
+#. of its I2C bus. Keep “I2C”.
+#: src/ui/displayLabel.js
+#, javascript-format
+msgid "I2C bus %s"
+msgstr "Bus I2C %s"
+
+#: src/ui/linkToggleButton.js
+msgid "Link displays"
+msgstr "Collega schermi"
+
+#. Translators: The title of the slider that sets every display while they are
+#. linked.
+#: src/ui/menu/brightnessMenuView.js
+#: src/ui/quickSettings/quickSettingsSliders.js
+msgid "All displays"
+msgstr "Tutti gli schermi"
+
+#: src/ui/menu/brightnessMenuView.js
+msgid "All monitors are hidden in Settings"
+msgstr "Tutti i monitor sono nascosti nelle impostazioni dell'estensione"
+
+#: src/ui/menu/brightnessMenuView.js
+#: src/ui/quickSettings/quickSettingsSliders.js
+msgid "Brightness for all displays"
+msgstr "Luminosità di tutti gli schermi"
+
+#: src/ui/menu/brightnessMenuView.js
+msgid "Could not detect monitors via ddcutil"
+msgstr "Impossibile rilevare i monitor tramite ddcutil"
+
+#. Translators: %s is the error that ddcutil reported, in English.
+#: src/ui/menu/brightnessMenuView.js
+#, javascript-format
+msgid "Could not detect monitors: %s"
+msgstr "Impossibile rilevare i monitor: %s"
+
+#: src/ui/menu/brightnessMenuView.js
+msgid "Loading displays…"
+msgstr "Caricamento degli schermi…"
+
+#: src/ui/menu/brightnessMenuView.js
+msgid "No monitors detected"
+msgstr "Nessun monitor rilevato"
+
+#: src/ui/menu/brightnessMenuView.js
+msgid "Reload Displays"
+msgstr "Rileva di nuovo gli schermi"
+
+#. Translators: A menu item that opens the extension's preferences.
+#: src/ui/menu/brightnessMenuView.js
+msgid "Settings"
+msgstr "Impostazioni"
+
+#. Translators: Keep “ddcutil”, the name of a program.
+#: src/ui/menu/brightnessMenuView.js
+msgid "ddcutil executable not found"
+msgstr "Eseguibile di ddcutil non trovato"
+
+#. Translators: A name for screen readers; %s is the display's accessible name, such as
+#. “DELL U2723QE (DP-1)”.
+#: src/ui/menu/sliderBuilder.js
+#, javascript-format
+msgid "Blue level for %s"
+msgstr "Livello del blu di %s"
+
+#. Translators: A name for screen readers; %s is the display's accessible name, such as
+#. “DELL U2723QE (DP-1)”.
+#: src/ui/menu/sliderBuilder.js src/ui/quickSettings/quickSettingsSliders.js
+#, javascript-format
+msgid "Brightness for %s"
+msgstr "Luminosità di %s"
+
+#. Translators: A name for screen readers; %s is the display's accessible name, such as
+#. “DELL U2723QE (DP-1)”.
+#: src/ui/menu/sliderBuilder.js
+#, javascript-format
+msgid "Contrast for %s"
+msgstr "Contrasto di %s"
+
+#. Translators: A name for screen readers; %s is the display's accessible name, such as
+#. “DELL U2723QE (DP-1)”.
+#: src/ui/menu/sliderBuilder.js
+#, javascript-format
+msgid "Green level for %s"
+msgstr "Livello del verde di %s"
+
+#. Translators: A name for screen readers; %s is the display's accessible name, such as
+#. “DELL U2723QE (DP-1)”.
+#: src/ui/menu/sliderBuilder.js
+#, javascript-format
+msgid "Red level for %s"
+msgstr "Livello del rosso di %s"
+
+#: src/ui/optionalControls.js
+msgid "Contrast controls unavailable"
+msgstr "Controlli del contrasto non disponibili"
+
+#: src/ui/optionalControls.js
+msgid "Could not check RGB controls"
+msgstr "Impossibile verificare i controlli RGB"
+
+#: src/ui/optionalControls.js
+msgid "Could not check contrast controls"
+msgstr "Impossibile verificare i controlli del contrasto"
+
+#: src/ui/optionalControls.js
+msgid "Monitor controls could not be checked"
+msgstr "Impossibile verificare i controlli dei monitor"
+
+#: src/ui/optionalControls.js
+msgid "No compatible external display was available to check RGB controls"
+msgstr ""
+"Nessuno schermo esterno compatibile era disponibile per verificare i "
+"controlli RGB"
+
+#: src/ui/optionalControls.js
+msgid "No compatible external display was available to check contrast controls"
+msgstr ""
+"Nessuno schermo esterno compatibile era disponibile per verificare i "
+"controlli del contrasto"
+
+#: src/ui/optionalControls.js
+msgid "RGB controls unavailable"
+msgstr "Controlli RGB non disponibili"
+
+#: src/ui/optionalControls.js
+msgid ""
+"The extension could not find compatible contrast controls on any detected "
+"monitor"
+msgstr ""
+"L'estensione non ha trovato controlli del contrasto compatibili su nessun "
+"monitor rilevato"
+
+#: src/ui/optionalControls.js
+msgid ""
+"The extension could not find compatible red, green, or blue controls on any "
+"detected monitor"
+msgstr ""
+"L'estensione non ha trovato controlli compatibili per rosso, verde o blu su "
+"nessun monitor rilevato"
+
+#: src/ui/quickSettings/screenBrightnessSystemIndicator.js
+msgid "Display Brightness"
+msgstr "Luminosità schermo"
+
+#. Translators: The subtitle of the Quick Settings tile.
+#: src/ui/quickSettings/screenBrightnessSystemIndicator.js
+msgid "Monitor controls"
+msgstr "Controlli dei monitor"
+
+#. Translators: A level in percent, such as “70%”, beside a slider and in the on-screen
+#. feedback.
+#: src/ui/slider/formatPercent.js
+#, javascript-format
+msgid "%d%%"
+msgstr "%d%%"
+
+#~ msgid "Check the GNOME Shell log for details"
+#~ msgstr "Consultare il registro di GNOME Shell per i dettagli"
+
+#~ msgid "Could not add the brightness controls to Quick Settings"
+#~ msgstr ""
+#~ "Impossibile aggiungere i controlli della luminosità alle impostazioni "
+#~ "rapide"
+
+#~ msgid "Could not add the brightness controls to the top bar"
+#~ msgstr ""
+#~ "Impossibile aggiungere i controlli della luminosità alla barra superiore"
+
+#~ msgid "No compatible brightness controls detected"
+#~ msgstr "Nessun controllo della luminosità compatibile rilevato"
+
+#~ msgid "Selectable text"
+#~ msgstr "Testo selezionabile"
+
+#~ msgid "Show Monitor Names"
+#~ msgstr "Mostra nomi dei monitor"
+
+#~ msgid ""
+#~ "Show each display's name on its controls and in the on-screen feedback"
+#~ msgstr ""
+#~ "Mostra il nome di ogni schermo sui suoi controlli e nell'indicazione a "
+#~ "schermo"
+
+#~ msgid ""
+#~ "The existing indicator remains active. Check the GNOME Shell log for "
+#~ "details."
+#~ msgstr ""
+#~ "L'indicatore esistente rimane attivo. Consultare il registro di GNOME "
+#~ "Shell per i dettagli."

@@ -1,0 +1,724 @@
+# Machine translation, not yet reviewed by a native speaker. Corrections are welcome.
+# Arabic translation of gnome-extension-brightness2@bruno.englert.gitlab.com.
+# Copyright (C) 2021 Bruno Englert
+# This file is distributed under the same license as the gnome-extension-brightness2@bruno.englert.gitlab.com package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-extension-brightness2@bruno.englert.gitlab.com\n"
+"Report-Msgid-Bugs-To: https://github.com/englertbruno/"
+"gnome_extension_ddp_brightness/issues\n"
+"PO-Revision-Date: 2026-11-25 18:51+0100\n"
+"Last-Translator: Machine translation\n"
+"Language-Team: ar\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+"X-Review-Status: machine\n"
+
+#: src/preferences/monitorSwitchesRow.js
+msgid "External monitors appear here after the extension detects them"
+msgstr "تظهر الشاشات الخارجية هنا بعد أن يكتشفها الامتداد"
+
+#: src/preferences/monitorSwitchesRow.js
+msgid "No monitors detected yet"
+msgstr "لم تُكتشف أي شاشات بعد"
+
+#: src/preferences/preferencePages.js
+msgid "Add per-display controls for monitors that report contrast support"
+msgstr "أضف عنصر تحكم خاصًا بكل شاشة تُبلغ عن دعمها للتباين"
+
+#: src/preferences/preferencePages.js
+msgid "Add per-display red, green, and blue controls when supported"
+msgstr "أضف عناصر تحكم بالأحمر والأخضر والأزرق لكل شاشة تدعمها"
+
+#. Translators: Quote the menu item as you translated it.
+#: src/preferences/preferencePages.js
+msgid "Add “Logs” to the brightness menu"
+msgstr "أضف ”السجلات“ إلى قائمة السطوع"
+
+#: src/preferences/preferencePages.js
+msgid "Allow 0% Brightness"
+msgstr "اسمح بسطوع 0٪"
+
+#. Translators: Keep the code in parentheses.
+#: src/preferences/preferencePages.js
+msgid "Alternative (0x6B)"
+msgstr "بديل (0x6B)"
+
+#: src/preferences/preferencePages.js
+msgid "Appearance"
+msgstr "المظهر"
+
+#: src/preferences/preferencePages.js
+msgid "Automatic"
+msgstr "تلقائي"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Automatic is recommended. It tries standard DDC/CI brightness (VCP 0x10), "
+"then alternative backlight control (VCP 0x6B)."
+msgstr ""
+"يُنصح بالخيار التلقائي. يجرّب أولًا سطوع DDC/CI القياسي (VCP 0x10)، ثم التحكم "
+"البديل بالإضاءة الخلفية (VCP 0x6B)."
+
+#: src/preferences/preferencePages.js
+msgid "Both shortcuts adjust all detected displays"
+msgstr "يضبط كلا الاختصارين كل الشاشات المكتشفة"
+
+#: src/preferences/preferencePages.js
+msgid "Choose which external monitors the extension controls"
+msgstr "اختر الشاشات الخارجية التي يتحكم فيها الامتداد"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Contrast support could not be checked because no compatible external display "
+"was available. Connect a monitor, then turn this option off and on to retry."
+msgstr ""
+"تعذّر فحص دعم التباين لعدم توفر شاشة خارجية متوافقة. وصّل شاشة، ثم عطّل هذا "
+"الخيار ثم شغّله لإعادة المحاولة."
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Contrast support could not be checked. Turn this option off and on to retry."
+msgstr "تعذّر فحص دعم التباين. عطّل هذا الخيار ثم شغّله لإعادة المحاولة."
+
+#: src/preferences/preferencePages.js
+msgid "Control the built-in display alongside external monitors"
+msgstr "تحكّم في الشاشة المدمجة إلى جانب الشاشات الخارجية"
+
+#: src/preferences/preferencePages.js
+msgid "Decrease brightness of all displays"
+msgstr "اخفض سطوع كل الشاشات"
+
+#: src/preferences/preferencePages.js
+msgid "Detailed Logging"
+msgstr "تسجيل مفصّل"
+
+#. Translators: The title of a section of the preferences.
+#. Translators: The title of the menu's display controls, beside the button that
+#. links the displays.
+#: src/preferences/preferencePages.js src/ui/menu/brightnessMenuView.js
+msgid "Displays"
+msgstr "الشاشات"
+
+#: src/preferences/preferencePages.js
+msgid "External Monitors"
+msgstr "الشاشات الخارجية"
+
+#: src/preferences/preferencePages.js
+msgid "External monitor brightness method"
+msgstr "طريقة ضبط سطوع الشاشات الخارجية"
+
+#: src/preferences/preferencePages.js
+msgid "External monitor update delay (ms)"
+msgstr "تأخير تحديث الشاشات الخارجية (ملّي ثانية)"
+
+#: src/preferences/preferencePages.js
+msgid "Extra Controls"
+msgstr "عناصر تحكم إضافية"
+
+#: src/preferences/preferencePages.js
+msgid "Extra ddcutil options (optional)"
+msgstr "خيارات ddcutil إضافية (اختيارية)"
+
+#: src/preferences/preferencePages.js
+msgid "Include Built-In Display"
+msgstr "ضمّن الشاشة المدمجة"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Include ddcutil diagnostics in the troubleshooting log. They may contain "
+"monitor identifiers."
+msgstr ""
+"ضمّن تشخيصات ddcutil في سجل استكشاف الأخطاء. قد تحتوي على معرّفات الشاشات."
+
+#: src/preferences/preferencePages.js
+msgid "Increase brightness of all displays"
+msgstr "ارفع سطوع كل الشاشات"
+
+#: src/preferences/preferencePages.js
+msgid "Indicator location"
+msgstr "مكان ظهور الامتداد"
+
+#: src/preferences/preferencePages.js
+msgid "Keyboard Shortcuts"
+msgstr "اختصارات لوحة المفاتيح"
+
+#: src/preferences/preferencePages.js
+msgid "Keyboard and Mouse"
+msgstr "لوحة المفاتيح والفأرة"
+
+#: src/preferences/preferencePages.js
+msgid "Link Displays"
+msgstr "ربط الشاشات"
+
+#. Translators: A menu item that opens the troubleshooting log.
+#: src/preferences/preferencePages.js src/ui/menu/brightnessMenuView.js
+msgid "Logs"
+msgstr "السجلات"
+
+#: src/preferences/preferencePages.js
+msgid "Monitor Communication"
+msgstr "الاتصال بالشاشات"
+
+#: src/preferences/preferencePages.js
+msgid "Mouse Wheel"
+msgstr "عجلة الفأرة"
+
+#: src/preferences/preferencePages.js
+msgid "Mouse-wheel step (%)"
+msgstr "مقدار التغيير بعجلة الفأرة (٪)"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"No compatible RGB controls were available on the last check. Turn this "
+"option off and on to check again."
+msgstr ""
+"لم تتوفر عناصر تحكم RGB متوافقة عند آخر فحص. عطّل هذا الخيار ثم شغّله للفحص "
+"مجددًا."
+
+#: src/preferences/preferencePages.js
+msgid ""
+"No compatible contrast controls were available on the last check. Turn this "
+"option off and on to check again."
+msgstr ""
+"لم تتوفر عناصر تحكم بالتباين متوافقة عند آخر فحص. عطّل هذا الخيار ثم شغّله "
+"للفحص مجددًا."
+
+#: src/preferences/preferencePages.js
+msgid "Percentage points changed per shortcut press"
+msgstr "عدد النقاط المئوية التي تتغير مع كل ضغطة على الاختصار"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Percentage points changed per wheel notch, on all displays. Touchpad "
+"scrolling is proportional."
+msgstr ""
+"عدد النقاط المئوية التي تتغير في كل الشاشات مع كل درجة من دوران العجلة. "
+"يتناسب التغيّر مع مقدار التمرير بلوحة اللمس."
+
+#: src/preferences/preferencePages.js
+msgid "Query Sleeping Displays"
+msgstr "استعلم من الشاشات في وضع السكون"
+
+#. Translators: Use the name that GNOME Shell's own translation gives
+#. Quick Settings.
+#: src/preferences/preferencePages.js
+msgid "Quick Settings"
+msgstr "الإعدادات السريعة"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"RGB support could not be checked because no compatible external display was "
+"available. Connect a monitor, then turn this option off and on to retry."
+msgstr ""
+"تعذّر فحص دعم RGB لعدم توفر شاشة خارجية متوافقة. وصّل شاشة، ثم عطّل هذا الخيار "
+"ثم شغّله لإعادة المحاولة."
+
+#: src/preferences/preferencePages.js
+msgid "RGB support could not be checked. Turn this option off and on to retry."
+msgstr "تعذّر فحص دعم RGB. عطّل هذا الخيار ثم شغّله لإعادة المحاولة."
+
+#: src/preferences/preferencePages.js
+msgid "Shortcut step (%)"
+msgstr "مقدار التغيير بالاختصار (٪)"
+
+#: src/preferences/preferencePages.js
+msgid "Show Contrast Controls"
+msgstr "أظهر عناصر التحكم بالتباين"
+
+#: src/preferences/preferencePages.js
+msgid "Show Log Menu Item"
+msgstr "أظهر عنصر السجل في القائمة"
+
+#: src/preferences/preferencePages.js
+msgid "Show On-Screen Feedback"
+msgstr "أظهر النافذة المنبثقة على الشاشة"
+
+#: src/preferences/preferencePages.js
+msgid "Show Percentages"
+msgstr "أظهر النسب المئوية"
+
+#: src/preferences/preferencePages.js
+msgid "Show RGB Controls"
+msgstr "أظهر عناصر تحكم RGB"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Show a menu in the top bar, or brightness sliders and a menu tile in Quick "
+"Settings"
+msgstr ""
+"اعرض قائمة في الشريط العلوي، أو منزلقات السطوع وزر قائمة في الإعدادات السريعة"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Show extension feedback. GNOME may still show feedback for the built-in "
+"display."
+msgstr ""
+"اعرض النافذة المنبثقة للامتداد. قد يظل GNOME يعرض نافذته المنبثقة للشاشة "
+"المدمجة."
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Show one slider for all displays instead of one for each. Contrast and RGB "
+"controls are hidden while displays are linked."
+msgstr ""
+"اعرض منزلقًا واحدًا لكل الشاشات بدلًا من منزلق لكل شاشة. تُخفى عناصر التحكم "
+"بالتباين و RGB ما دامت الشاشات مربوطة."
+
+#. Translators: The on-screen feedback is the popup that shows the level
+#. when brightness changes.
+#: src/preferences/preferencePages.js
+msgid "Show percentages beside sliders and in on-screen feedback"
+msgstr "اعرض النسب المئوية بجانب المنزلقات وفي النافذة المنبثقة"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Skip the power-state check and query every monitor. Enable only when a "
+"working monitor is missing."
+msgstr ""
+"تجاوز فحص حالة الطاقة واستعلم من كل الشاشات. فعّل هذا فقط إذا لم تظهر شاشة "
+"تعمل."
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Some monitors turn the backlight off at 0% and may be difficult to recover"
+msgstr "تطفئ بعض الشاشات إضاءتها الخلفية عند 0٪، وقد يصعب إرجاعها إلى العمل"
+
+#. Translators: Keep the code in parentheses.
+#: src/preferences/preferencePages.js
+msgid "Standard (0x10)"
+msgstr "قياسي (0x10)"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"The defaults work for most monitors. Change these only to diagnose "
+"compatibility or communication problems."
+msgstr ""
+"تعمل الإعدادات المبدئية مع معظم الشاشات. لا تغيّرها إلا لتشخيص مشاكل التوافق "
+"أو الاتصال."
+
+#. Translators: Use the name that GNOME Shell's own translation gives
+#. the top bar.
+#: src/preferences/preferencePages.js
+msgid "Top bar"
+msgstr "الشريط العلوي"
+
+#: src/preferences/preferencePages.js
+msgid "Troubleshooting"
+msgstr "استكشاف الأخطاء"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Wait after the latest control change before sending it to the monitor. "
+"Higher values combine rapid changes into fewer commands but feel less "
+"immediate."
+msgstr ""
+"انتظر بعد آخر تغيير في عناصر التحكم قبل إرساله إلى الشاشة. القيم الأعلى تجمع "
+"التغييرات السريعة في أوامر أقل، لكن الاستجابة تبدو أقل فورية."
+
+#. Translators: Keep “ddcutil”, the name of a program.
+#: src/preferences/preferencePages.js
+msgid "ddcutil executable (default: ddcutil)"
+msgstr "ملف ddcutil التنفيذي (المبدئي: ddcutil)"
+
+#: src/preferences/rowBinders.js
+msgid "Another shortcut of this extension already uses these keys"
+msgstr "يستخدم اختصار آخر لهذا الامتداد هذه المفاتيح بالفعل"
+
+#: src/preferences/rowBinders.js
+msgid ""
+"Invalid shell quoting. Close any open quotes or remove a trailing escape."
+msgstr ""
+"صياغة علامات الاقتباس غير صالحة وفق قواعد مفسّر الأوامر. أغلق أي علامة اقتباس "
+"مفتوحة أو أزل محرف الهروب في آخر النص."
+
+#: src/preferences/shortcutWidget.js src/preferences/shortcutWidget.ui
+msgid "Enter the new shortcut"
+msgstr "أدخِل اختصارًا جديدًا"
+
+#: src/preferences/shortcutWidget.js
+msgid "Reserved or invalid binding"
+msgstr "اختصار محجوز أو غير صالح"
+
+#: src/preferences/shortcutWidget.ui
+msgid "Change Shortcut"
+msgstr "غيّر الاختصار"
+
+#: src/preferences/shortcutWidget.ui
+msgid "Clear Shortcut"
+msgstr "امسح الاختصار"
+
+#. Shown in place of a keyboard shortcut when none is set.
+#: src/preferences/shortcutWidget.ui
+msgid "Disabled"
+msgstr "معطّل"
+
+#. Esc is the Escape key; name it as keyboards in your language label it.
+#: src/preferences/shortcutWidget.ui
+msgid "Press Esc to cancel"
+msgstr "اضغط Esc للإلغاء"
+
+#: src/preferences/shortcutWidget.ui
+msgid "Set Shortcut"
+msgstr "حدد اختصارًا"
+
+#: src/runtime/brightnessRuntime.js
+msgid "Another extension already registered a shortcut with the same name"
+msgstr "سجّل امتداد آخر اختصارًا بالاسم نفسه من قبل"
+
+#: src/runtime/brightnessRuntime.js
+msgid "Could not register a brightness shortcut"
+msgstr "تعذّر تسجيل اختصار للسطوع"
+
+#: src/ui/brightnessMenuController.js
+msgid "Could not change monitor setting"
+msgstr "تعذّر تغيير إعداد الشاشة"
+
+#: src/ui/brightnessMenuController.js
+msgid "The display rejected the command"
+msgstr "رفضت الشاشة الأمر"
+
+#. Translators: A display's name and its brightness in the on-screen feedback,
+#. joined by a middle dot, such as “Dell · DP-1 · 70%”.
+#. Translators: A display's brand and where it is connected, joined by a middle dot, such
+#. as “Dell · DP-1”.
+#: src/ui/brightnessOsd.js src/ui/displayLabel.js
+#, javascript-format
+msgid "%1$s · %2$s"
+msgstr "%1$s · %2$s"
+
+#: src/ui/dialog/installDdcutilDialog.js src/ui/dialog/logDialog.js
+msgid "OK"
+msgstr "حسنًا"
+
+#. Translators: Ctrl+C is the copy shortcut; name the keys as keyboards in your
+#. language label them.
+#: src/ui/dialog/installDdcutilDialog.js
+msgid "Select the text below and press Ctrl+C to copy it"
+msgstr "حدّد النص أدناه واضغط Ctrl+C لنسخه"
+
+#: src/ui/dialog/installDdcutilDialog.js
+msgid "ddcutil installation instructions"
+msgstr "تعليمات تثبيت ddcutil"
+
+#: src/ui/dialog/installInstructions.js
+msgid "1) Install ddcutil"
+msgstr "1) ثبّت ddcutil"
+
+#: src/ui/dialog/installInstructions.js
+msgid "2) Verify display access"
+msgstr "2) تحقق من الوصول إلى الشاشات"
+
+#: src/ui/dialog/installInstructions.js
+msgid "3) Apply only the fixes indicated by the diagnostics"
+msgstr "3) طبّق فقط الإصلاحات التي يشير إليها التشخيص"
+
+#. Translators: Keep "i2c", extraGroups and the file name unchanged.
+#: src/ui/dialog/installInstructions.js
+msgid "Add \"i2c\" to your user's extraGroups in configuration.nix."
+msgstr "أضف \"i2c\" إلى extraGroups الخاصة بحسابك في configuration.nix."
+
+#. Translators: Keep pkgs.ddcutil, environment.systemPackages and the command after
+#. “run:” unchanged.
+#: src/ui/dialog/installInstructions.js
+msgid ""
+"Add pkgs.ddcutil to environment.systemPackages, then run: sudo nixos-rebuild "
+"switch"
+msgstr ""
+"أضف pkgs.ddcutil إلى environment.systemPackages، ثم نفّذ: sudo nixos-rebuild "
+"switch"
+
+#. Translators: %s is the name of the Linux distribution.
+#: src/ui/dialog/installInstructions.js
+#, javascript-format
+msgid "Detected distro: %s"
+msgstr "التوزيعة المكتشفة: %s‎"
+
+#. Translators: Keep the address unchanged.
+#: src/ui/dialog/installInstructions.js
+msgid "For distro-specific help: https://www.ddcutil.com/i2c_permissions/"
+msgstr "للمساعدة الخاصة بتوزيعتك: https://www.ddcutil.com/i2c_permissions/"
+
+#. Translators: Keep “i2c-dev”, the name of a kernel module.
+#: src/ui/dialog/installInstructions.js
+msgid "If diagnostics report that i2c-dev is unavailable:"
+msgstr "إذا أفاد التشخيص بأن i2c-dev غير متاح:"
+
+#. Translators: Keep “i2c”, the name of a user group, and “ddcutil”, the name of a
+#. program.
+#: src/ui/dialog/installInstructions.js
+msgid ""
+"If your distro uses the i2c group and ddcutil reports a permission error:"
+msgstr "إذا كانت توزيعتك تستخدم مجموعة i2c وأبلغ ddcutil عن خطأ في الصلاحيات:"
+
+#. Translators: Keep ddcutil and the names of the package managers.
+#: src/ui/dialog/installInstructions.js
+msgid ""
+"Install ddcutil with your distro package manager (apt, dnf, pacman, zypper, "
+"…)."
+msgstr "ثبّت ddcutil بمدير الحزم في توزيعتك (apt, dnf, pacman, zypper, …)."
+
+#: src/ui/dialog/installInstructions.js
+msgid "Log out and back in, or reboot, if display access is still blocked."
+msgstr ""
+"إذا ظل الوصول إلى الشاشات محجوبًا، فسجّل الخروج ثم سجّل الدخول مجددًا، أو أعد "
+"تشغيل الجهاز."
+
+#: src/ui/dialog/installInstructions.js
+msgid "Recent distro packages normally install the required udev rules."
+msgstr "تثبّت الحزم الحديثة في التوزيعات عادةً قواعد udev المطلوبة."
+
+#: src/ui/dialog/installInstructions.js
+msgid "Run the second command only if detection fails."
+msgstr "لا تنفّذ الأمر الثاني إلا إذا تعذّر اكتشاف الشاشات."
+
+#. Translators: Keep the command unchanged.
+#: src/ui/dialog/installInstructions.js
+msgid "Run: sudo nixos-rebuild switch"
+msgstr "نفّذ: sudo nixos-rebuild switch"
+
+#. Translators: Keep the setting and the file name unchanged.
+#: src/ui/dialog/installInstructions.js
+msgid "Set hardware.i2c.enable = true in configuration.nix."
+msgstr "اضبط hardware.i2c.enable = true في configuration.nix."
+
+#: src/ui/dialog/installInstructions.js
+msgid "Then log out and back in."
+msgstr "ثم سجّل الخروج وأعِد تسجيل الدخول."
+
+#. Translators: Shown as the distribution when it has no name.
+#: src/ui/dialog/installInstructions.js
+msgid "Unknown"
+msgstr "غير معروفة"
+
+#: src/ui/dialog/logDialog.js
+msgid "Clear Log"
+msgstr "امسح السجل"
+
+#: src/ui/dialog/logDialog.js
+msgid "Extension log text"
+msgstr "نص سجل الامتداد"
+
+#: src/ui/dialog/logDialog.js
+msgid "No log entries yet"
+msgstr "لا مدخلات في السجل بعد"
+
+#. Translators: Ctrl+C is the copy shortcut; name the keys as keyboards in your
+#. language label them.
+#: src/ui/dialog/logDialog.js
+msgid ""
+"Select the log text and press Ctrl+C to copy it. Review monitor identifiers "
+"before sharing."
+msgstr "حدّد نص السجل واضغط Ctrl+C لنسخه. راجع معرّفات الشاشات قبل مشاركته."
+
+#. Translators: The title of the extension's notifications, not the extension's name;
+#. translate it.
+#. Translators: The top bar button's name for screen readers, not the extension's name;
+#. translate it.
+#: src/ui/dialog/troubleshootingDialogManager.js
+#: src/ui/screenBrightnessPanelMenu.js
+msgid "Adjust Display Brightness"
+msgstr "اضبط سطوع الشاشة"
+
+#. Translators: Keep the command in quotes unchanged.
+#: src/ui/dialog/troubleshootingDialogManager.js
+msgid "An extension action failed. Check \"journalctl /usr/bin/gnome-shell\"."
+msgstr "فشل أحد إجراءات الامتداد. راجع \"journalctl /usr/bin/gnome-shell\"."
+
+#. Translators: A monitor name followed by where it is connected.
+#: src/ui/displayLabel.js
+#, javascript-format
+msgid "%1$s (%2$s)"
+msgstr "%1$s (%2$s)"
+
+#. Translators: The name of a laptop's screen or another built-in display, shown above its
+#. controls and in the on-screen feedback. Screen readers also read it as %s in
+#. “Brightness for %s”.
+#: src/ui/displayLabel.js
+msgid "Built-in display"
+msgstr "الشاشة المدمجة"
+
+#. Translators: Where a monitor is connected when its connector is unknown; %s is the number
+#. of its I2C bus. Keep “I2C”.
+#: src/ui/displayLabel.js
+#, javascript-format
+msgid "I2C bus %s"
+msgstr "ناقل I2C %s"
+
+#: src/ui/linkToggleButton.js
+msgid "Link displays"
+msgstr "ربط الشاشات"
+
+#. Translators: The title of the slider that sets every display while they are
+#. linked.
+#: src/ui/menu/brightnessMenuView.js
+#: src/ui/quickSettings/quickSettingsSliders.js
+msgid "All displays"
+msgstr "كل الشاشات"
+
+#: src/ui/menu/brightnessMenuView.js
+msgid "All monitors are hidden in Settings"
+msgstr "أُخفيت كل الشاشات عبر الإعدادات"
+
+#: src/ui/menu/brightnessMenuView.js
+#: src/ui/quickSettings/quickSettingsSliders.js
+msgid "Brightness for all displays"
+msgstr "سطوع كل الشاشات"
+
+#: src/ui/menu/brightnessMenuView.js
+msgid "Could not detect monitors via ddcutil"
+msgstr "تعذّر اكتشاف الشاشات عبر ddcutil"
+
+#. Translators: %s is the error that ddcutil reported, in English.
+#: src/ui/menu/brightnessMenuView.js
+#, javascript-format
+msgid "Could not detect monitors: %s"
+msgstr "تعذّر اكتشاف الشاشات: %s‎"
+
+#: src/ui/menu/brightnessMenuView.js
+msgid "Loading displays…"
+msgstr "جارٍ تحميل الشاشات…"
+
+#: src/ui/menu/brightnessMenuView.js
+msgid "No monitors detected"
+msgstr "لم تُكتشف أي شاشات"
+
+#: src/ui/menu/brightnessMenuView.js
+msgid "Reload Displays"
+msgstr "أعد تحميل الشاشات"
+
+#. Translators: A menu item that opens the extension's preferences.
+#: src/ui/menu/brightnessMenuView.js
+msgid "Settings"
+msgstr "الإعدادات"
+
+#. Translators: Keep “ddcutil”, the name of a program.
+#: src/ui/menu/brightnessMenuView.js
+msgid "ddcutil executable not found"
+msgstr "لم يُعثر على برنامج ddcutil"
+
+#. Translators: A name for screen readers; %s is the display's accessible name, such as
+#. “DELL U2723QE (DP-1)”.
+#: src/ui/menu/sliderBuilder.js
+#, javascript-format
+msgid "Blue level for %s"
+msgstr "مستوى الأزرق في %s"
+
+#. Translators: A name for screen readers; %s is the display's accessible name, such as
+#. “DELL U2723QE (DP-1)”.
+#: src/ui/menu/sliderBuilder.js src/ui/quickSettings/quickSettingsSliders.js
+#, javascript-format
+msgid "Brightness for %s"
+msgstr "سطوع %s"
+
+#. Translators: A name for screen readers; %s is the display's accessible name, such as
+#. “DELL U2723QE (DP-1)”.
+#: src/ui/menu/sliderBuilder.js
+#, javascript-format
+msgid "Contrast for %s"
+msgstr "تباين %s"
+
+#. Translators: A name for screen readers; %s is the display's accessible name, such as
+#. “DELL U2723QE (DP-1)”.
+#: src/ui/menu/sliderBuilder.js
+#, javascript-format
+msgid "Green level for %s"
+msgstr "مستوى الأخضر في %s"
+
+#. Translators: A name for screen readers; %s is the display's accessible name, such as
+#. “DELL U2723QE (DP-1)”.
+#: src/ui/menu/sliderBuilder.js
+#, javascript-format
+msgid "Red level for %s"
+msgstr "مستوى الأحمر في %s"
+
+#: src/ui/optionalControls.js
+msgid "Contrast controls unavailable"
+msgstr "عناصر التحكم بالتباين غير متاحة"
+
+#: src/ui/optionalControls.js
+msgid "Could not check RGB controls"
+msgstr "تعذّر فحص عناصر تحكم RGB"
+
+#: src/ui/optionalControls.js
+msgid "Could not check contrast controls"
+msgstr "تعذّر فحص عناصر التحكم بالتباين"
+
+#: src/ui/optionalControls.js
+msgid "Monitor controls could not be checked"
+msgstr "تعذّر فحص عناصر التحكم في الشاشات"
+
+#: src/ui/optionalControls.js
+msgid "No compatible external display was available to check RGB controls"
+msgstr "لم تتوفر شاشة خارجية متوافقة لفحص عناصر تحكم RGB"
+
+#: src/ui/optionalControls.js
+msgid "No compatible external display was available to check contrast controls"
+msgstr "لم تتوفر شاشة خارجية متوافقة لفحص عناصر التحكم بالتباين"
+
+#: src/ui/optionalControls.js
+msgid "RGB controls unavailable"
+msgstr "عناصر تحكم RGB غير متاحة"
+
+#: src/ui/optionalControls.js
+msgid ""
+"The extension could not find compatible contrast controls on any detected "
+"monitor"
+msgstr "لم يجد الامتداد عناصر تحكم بالتباين متوافقة في أي من الشاشات المكتشفة"
+
+#: src/ui/optionalControls.js
+msgid ""
+"The extension could not find compatible red, green, or blue controls on any "
+"detected monitor"
+msgstr ""
+"لم يجد الامتداد عناصر تحكم بالأحمر أو الأخضر أو الأزرق متوافقة في أي من "
+"الشاشات المكتشفة"
+
+#: src/ui/quickSettings/screenBrightnessSystemIndicator.js
+msgid "Display Brightness"
+msgstr "سطوع الشاشة"
+
+#. Translators: The subtitle of the Quick Settings tile.
+#: src/ui/quickSettings/screenBrightnessSystemIndicator.js
+msgid "Monitor controls"
+msgstr "التحكم بالشاشات"
+
+#. Translators: A level in percent, such as “70%”, beside a slider and in the on-screen
+#. feedback.
+#: src/ui/slider/formatPercent.js
+#, javascript-format
+msgid "%d%%"
+msgstr "%d٪"
+
+#~ msgid "Check the GNOME Shell log for details"
+#~ msgstr "راجع سجل GNOME Shell لمعرفة التفاصيل"
+
+#~ msgid "Could not add the brightness controls to Quick Settings"
+#~ msgstr "تعذّرت إضافة عناصر التحكم بالسطوع إلى الإعدادات السريعة"
+
+#~ msgid "Could not add the brightness controls to the top bar"
+#~ msgstr "تعذّرت إضافة عناصر التحكم بالسطوع إلى الشريط العلوي"
+
+#~ msgid "No compatible brightness controls detected"
+#~ msgstr "لم تُكتشف عناصر تحكم بالسطوع متوافقة"
+
+#~ msgid "Selectable text"
+#~ msgstr "نص قابل للتحديد"
+
+#~ msgid "Show Monitor Names"
+#~ msgstr "أظهر أسماء الشاشات"
+
+#~ msgid ""
+#~ "Show each display's name on its controls and in the on-screen feedback"
+#~ msgstr "اعرض اسم كل شاشة على عناصر التحكم الخاصة بها وفي النافذة المنبثقة"
+
+#~ msgid ""
+#~ "The existing indicator remains active. Check the GNOME Shell log for "
+#~ "details."
+#~ msgstr ""
+#~ "يبقى الامتداد نشطًا في مكانه الحالي. راجع سجل GNOME Shell لمعرفة التفاصيل."

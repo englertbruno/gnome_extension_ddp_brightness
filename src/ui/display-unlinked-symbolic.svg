@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-FileCopyrightText: 2026 Bruno Englert -->
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+    <path d="M7 3H4.5A3.5 3.5 0 0 0 4.5 10H7V9H4.5A2.5 2.5 0 0 1 4.5 4H7Z" fill="#2e3436"/>
+    <path d="M9 5H11.5A3.5 3.5 0 0 1 11.5 12H9V11H11.5A2.5 2.5 0 0 0 11.5 6H9Z" fill="#2e3436"/>
+</svg>

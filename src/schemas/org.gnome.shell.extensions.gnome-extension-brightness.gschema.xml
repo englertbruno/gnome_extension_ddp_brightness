@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-FileCopyrightText: 2021 Bruno Englert -->
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<schemalist>
+  <schema id="org.gnome.shell.extensions.gnome-extension-brightness"
+    path="/org/gnome/shell/extensions/gnome-extension-brightness/">
+    <key type="b" name="link-displays">
+      <default>false</default>
+      <summary>Control all displays with one slider instead of one slider per display</summary>
+    </key>
+    <key type="b" name="show-internal-slider">
+      <default>false</default>
+      <summary>Include a built-in display in brightness controls</summary>
+    </key>
+    <key type="b" name="show-value-label">
+      <default>true</default>
+      <summary>Show brightness percentages</summary>
+    </key>
+    <key type="b" name="show-osd">
+      <default>true</default>
+      <summary>Show OSD when brightness changes</summary>
+    </key>
+    <key type="i" name="button-location">
+      <range min="0" max="1"/>
+      <default>0</default>
+      <summary>Control location: 0 top bar, 1 Quick Settings</summary>
+    </key>
+    <key type="as" name="hidden-monitors">
+      <default>[]</default>
+      <summary>Monitor keys the extension ignores</summary>
+    </key>
+    <key type="a(ss)" name="detected-monitors">
+      <default>[]</default>
+      <summary>Monitor keys and labels from the last successful scan, shown in the preferences</summary>
+    </key>
+    <key type="b" name="show-log-button">
+      <default>true</default>
+      <summary>Show the log button in the menu</summary>
+    </key>
+    <key type="i" name="scroll-step-percent">
+      <range min="1" max="20"/>
+      <default>5</default>
+      <summary>Mouse wheel scroll step percent</summary>
+    </key>
+    <key type="i" name="keyboard-step-percent">
+      <range min="1" max="20"/>
+      <default>5</default>
+      <summary>Keyboard brightness change step percent</summary>
+    </key>
+    <key type="as" name="increase-brightness-shortcut">
+      <default><![CDATA[['<Ctrl><Super>Page_Up']]]></default>
+      <summary>Increase all displays keyboard shortcut</summary>
+    </key>
+    <key type="as" name="decrease-brightness-shortcut">
+      <default><![CDATA[['<Ctrl><Super>Page_Down']]]></default>
+      <summary>Decrease all displays keyboard shortcut</summary>
+    </key>
+    <key type="b" name="show-contrast-slider">
+      <default>true</default>
+      <summary>Show contrast sliders</summary>
+    </key>
+    <key type="b" name="show-color-sliders">
+      <default>false</default>
+      <summary>Show RGB color sliders</summary>
+    </key>
+    <key type="s" name="contrast-control-status">
+      <choices>
+        <choice value="unknown"/>
+        <choice value="available"/>
+        <choice value="unavailable"/>
+        <choice value="no-displays"/>
+        <choice value="check-failed"/>
+      </choices>
+      <default>'unknown'</default>
+      <summary>Last contrast-control capability check state</summary>
+    </key>
+    <key type="s" name="color-control-status">
+      <choices>
+        <choice value="unknown"/>
+        <choice value="available"/>
+        <choice value="unavailable"/>
+        <choice value="no-displays"/>
+        <choice value="check-failed"/>
+      </choices>
+      <default>'unknown'</default>
+      <summary>Last RGB-control capability check state</summary>
+    </key>
+    <key type="s" name="ddcutil-binary-path">
+      <default><![CDATA['ddcutil']]></default>
+      <summary>ddcutil executable name or path</summary>
+    </key>
+    <key type="s" name="ddcutil-additional-args">
+      <default><![CDATA['']]></default>
+      <summary>Additional args passed to ddcutil</summary>
+    </key>
+    <key type="d" name="ddcutil-queue-ms">
+      <range min="130" max="1000"/>
+      <default>250</default>
+      <summary>Delay after the latest control change before sending a write</summary>
+    </key>
+    <key type="i" name="brightness-control-method">
+      <range min="0" max="2"/>
+      <default>0</default>
+      <summary>Brightness control: 0 automatic, 1 standard, 2 alternative</summary>
+    </key>
+    <key type="b" name="allow-zero-brightness">
+      <default>false</default>
+      <summary>Allow brightness to reach zero</summary>
+    </key>
+    <key type="b" name="disable-display-state-check">
+      <default>false</default>
+      <summary>Query monitors without checking their power state first</summary>
+    </key>
+    <key type="b" name="verbose-debugging">
+      <default>false</default>
+      <summary>Enable verbose debugging logs</summary>
+    </key>
+  </schema>
+</schemalist>

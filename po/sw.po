@@ -1,0 +1,764 @@
+# Machine translation, not yet reviewed by a native speaker. Corrections are welcome.
+# Swahili translation of gnome-extension-brightness2@bruno.englert.gitlab.com.
+# Copyright (C) 2021 Bruno Englert
+# This file is distributed under the same license as the gnome-extension-brightness2@bruno.englert.gitlab.com package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-extension-brightness2@bruno.englert.gitlab.com\n"
+"Report-Msgid-Bugs-To: https://github.com/englertbruno/"
+"gnome_extension_ddp_brightness/issues\n"
+"PO-Revision-Date: 2026-11-25 18:59+0100\n"
+"Last-Translator: Machine translation\n"
+"Language-Team: sw\n"
+"Language: sw\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Review-Status: machine\n"
+
+#: src/preferences/monitorSwitchesRow.js
+msgid "External monitors appear here after the extension detects them"
+msgstr "Monita za nje huonekana hapa baada ya kiendelezi kuzigundua"
+
+#: src/preferences/monitorSwitchesRow.js
+msgid "No monitors detected yet"
+msgstr "Bado hakuna monita iliyogunduliwa"
+
+#: src/preferences/preferencePages.js
+msgid "Add per-display controls for monitors that report contrast support"
+msgstr ""
+"Ongeza vidhibiti vya kila skrini kwa monita zinazoripoti kuwa zinaunga mkono "
+"utofauti"
+
+#: src/preferences/preferencePages.js
+msgid "Add per-display red, green, and blue controls when supported"
+msgstr ""
+"Ongeza vidhibiti vya nyekundu, kijani na bluu kwa kila skrini vinapoungwa "
+"mkono"
+
+#. Translators: Quote the menu item as you translated it.
+#: src/preferences/preferencePages.js
+msgid "Add “Logs” to the brightness menu"
+msgstr "Ongeza “Kumbukumbu” kwenye menyu ya mwangaza"
+
+#: src/preferences/preferencePages.js
+msgid "Allow 0% Brightness"
+msgstr "Ruhusu Mwangaza wa 0%"
+
+#. Translators: Keep the code in parentheses.
+#: src/preferences/preferencePages.js
+msgid "Alternative (0x6B)"
+msgstr "Mbadala (0x6B)"
+
+#: src/preferences/preferencePages.js
+msgid "Appearance"
+msgstr "Mwonekano"
+
+#: src/preferences/preferencePages.js
+msgid "Automatic"
+msgstr "Kiotomatiki"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Automatic is recommended. It tries standard DDC/CI brightness (VCP 0x10), "
+"then alternative backlight control (VCP 0x6B)."
+msgstr ""
+"“Kiotomatiki” inapendekezwa. Mbinu hii hujaribu kwanza udhibiti wa kawaida "
+"wa mwangaza kupitia DDC/CI (VCP 0x10), kisha udhibiti mbadala wa mwanga wa "
+"nyuma (VCP 0x6B)."
+
+#: src/preferences/preferencePages.js
+msgid "Both shortcuts adjust all detected displays"
+msgstr "Njia zote mbili za mkato hurekebisha skrini zote zilizogunduliwa"
+
+#: src/preferences/preferencePages.js
+msgid "Choose which external monitors the extension controls"
+msgstr "Chagua monita za nje ambazo kiendelezi kitadhibiti"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Contrast support could not be checked because no compatible external display "
+"was available. Connect a monitor, then turn this option off and on to retry."
+msgstr ""
+"Haikuwezekana kukagua kama utofauti unaungwa mkono, kwa sababu hakukuwa na "
+"skrini ya nje inayooana. Chomeka monita. Baada ya hapo, zima kisha uwashe "
+"chaguo hili ili ujaribu tena."
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Contrast support could not be checked. Turn this option off and on to retry."
+msgstr ""
+"Haikuwezekana kukagua kama utofauti unaungwa mkono. Zima kisha uwashe chaguo "
+"hili ili ujaribu tena."
+
+#: src/preferences/preferencePages.js
+msgid "Control the built-in display alongside external monitors"
+msgstr "Dhibiti skrini iliyojengwa ndani pamoja na monita za nje"
+
+#: src/preferences/preferencePages.js
+msgid "Decrease brightness of all displays"
+msgstr "Punguza Mwangaza wa Skrini Zote"
+
+#: src/preferences/preferencePages.js
+msgid "Detailed Logging"
+msgstr "Weka Kumbukumbu za Kina"
+
+#. Translators: The title of a section of the preferences.
+#. Translators: The title of the menu's display controls, beside the button that
+#. links the displays.
+#: src/preferences/preferencePages.js src/ui/menu/brightnessMenuView.js
+msgid "Displays"
+msgstr "Skrini"
+
+#: src/preferences/preferencePages.js
+msgid "External Monitors"
+msgstr "Monita za Nje"
+
+#: src/preferences/preferencePages.js
+msgid "External monitor brightness method"
+msgstr "Mbinu ya Kudhibiti Mwangaza wa Monita za Nje"
+
+#: src/preferences/preferencePages.js
+msgid "External monitor update delay (ms)"
+msgstr "Ucheleweshaji wa Kusasisha Monita za Nje (ms)"
+
+#: src/preferences/preferencePages.js
+msgid "Extra Controls"
+msgstr "Vidhibiti vya Ziada"
+
+#: src/preferences/preferencePages.js
+msgid "Extra ddcutil options (optional)"
+msgstr "Chaguo za Ziada za ddcutil (Hiari)"
+
+#: src/preferences/preferencePages.js
+msgid "Include Built-In Display"
+msgstr "Jumuisha Skrini Iliyojengwa Ndani"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Include ddcutil diagnostics in the troubleshooting log. They may contain "
+"monitor identifiers."
+msgstr ""
+"Jumuisha taarifa za uchunguzi za ddcutil kwenye kumbukumbu za utatuzi. "
+"Taarifa hizo zinaweza kuwa na vitambulishi vya monita."
+
+#: src/preferences/preferencePages.js
+msgid "Increase brightness of all displays"
+msgstr "Ongeza Mwangaza wa Skrini Zote"
+
+#: src/preferences/preferencePages.js
+msgid "Indicator location"
+msgstr "Mahali pa Kiashiria"
+
+#: src/preferences/preferencePages.js
+msgid "Keyboard Shortcuts"
+msgstr "Njia za Mkato za Kibodi"
+
+#: src/preferences/preferencePages.js
+msgid "Keyboard and Mouse"
+msgstr "Kibodi na Kipanya"
+
+#: src/preferences/preferencePages.js
+msgid "Link Displays"
+msgstr "Dhibiti Skrini Pamoja"
+
+#. Translators: A menu item that opens the troubleshooting log.
+#: src/preferences/preferencePages.js src/ui/menu/brightnessMenuView.js
+msgid "Logs"
+msgstr "Kumbukumbu"
+
+#: src/preferences/preferencePages.js
+msgid "Monitor Communication"
+msgstr "Mawasiliano na Monita"
+
+#: src/preferences/preferencePages.js
+msgid "Mouse Wheel"
+msgstr "Gurudumu la Kipanya"
+
+#: src/preferences/preferencePages.js
+msgid "Mouse-wheel step (%)"
+msgstr "Hatua ya Gurudumu la Kipanya (%)"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"No compatible RGB controls were available on the last check. Turn this "
+"option off and on to check again."
+msgstr ""
+"Hakukuwa na vidhibiti vya RGB vinavyooana katika ukaguzi wa mwisho. Zima "
+"kisha uwashe chaguo hili ili ukague tena."
+
+#: src/preferences/preferencePages.js
+msgid ""
+"No compatible contrast controls were available on the last check. Turn this "
+"option off and on to check again."
+msgstr ""
+"Hakukuwa na vidhibiti vya utofauti vinavyooana katika ukaguzi wa mwisho. "
+"Zima kisha uwashe chaguo hili ili ukague tena."
+
+#: src/preferences/preferencePages.js
+msgid "Percentage points changed per shortcut press"
+msgstr ""
+"Kiasi cha mabadiliko ya mwangaza kwa pointi za asilimia kila unapobonyeza "
+"vitufe vya njia ya mkato"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Percentage points changed per wheel notch, on all displays. Touchpad "
+"scrolling is proportional."
+msgstr ""
+"Mabadiliko ya mwangaza wa skrini zote kwa pointi za asilimia kwa kila hatua "
+"ya kuzungusha gurudumu. Kwenye padi ya kugusa, mabadiliko ya mwangaza "
+"hulingana na kiasi cha kusogeza."
+
+#: src/preferences/preferencePages.js
+msgid "Query Sleeping Displays"
+msgstr "Omba Taarifa za Skrini Zilizo katika Hali ya Kulala"
+
+#. Translators: Use the name that GNOME Shell's own translation gives
+#. Quick Settings.
+#: src/preferences/preferencePages.js
+msgid "Quick Settings"
+msgstr "Mipangilio ya Haraka"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"RGB support could not be checked because no compatible external display was "
+"available. Connect a monitor, then turn this option off and on to retry."
+msgstr ""
+"Haikuwezekana kukagua kama RGB inaungwa mkono, kwa sababu hakukuwa na skrini "
+"ya nje inayooana. Chomeka monita. Baada ya hapo, zima kisha uwashe chaguo "
+"hili ili ujaribu tena."
+
+#: src/preferences/preferencePages.js
+msgid "RGB support could not be checked. Turn this option off and on to retry."
+msgstr ""
+"Haikuwezekana kukagua kama RGB inaungwa mkono. Zima kisha uwashe chaguo hili "
+"ili ujaribu tena."
+
+#: src/preferences/preferencePages.js
+msgid "Shortcut step (%)"
+msgstr "Hatua ya Njia ya Mkato (%)"
+
+#: src/preferences/preferencePages.js
+msgid "Show Contrast Controls"
+msgstr "Onyesha Vidhibiti vya Utofauti"
+
+#: src/preferences/preferencePages.js
+msgid "Show Log Menu Item"
+msgstr "Onyesha Kipengee cha Kumbukumbu kwenye Menyu"
+
+#: src/preferences/preferencePages.js
+msgid "Show On-Screen Feedback"
+msgstr "Onyesha Mrejesho kwenye Skrini"
+
+#: src/preferences/preferencePages.js
+msgid "Show Percentages"
+msgstr "Onyesha Asilimia"
+
+#: src/preferences/preferencePages.js
+msgid "Show RGB Controls"
+msgstr "Onyesha Vidhibiti vya RGB"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Show a menu in the top bar, or brightness sliders and a menu tile in Quick "
+"Settings"
+msgstr ""
+"Onyesha menyu kwenye upau wa juu, au vitelezi vya mwangaza na kigae cha "
+"menyu katika Mipangilio ya Haraka"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Show extension feedback. GNOME may still show feedback for the built-in "
+"display."
+msgstr ""
+"Onyesha mrejesho wa kiendelezi. GNOME bado inaweza kuonyesha mrejesho kwa "
+"skrini iliyojengwa ndani."
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Show one slider for all displays instead of one for each. Contrast and RGB "
+"controls are hidden while displays are linked."
+msgstr ""
+"Onyesha kitelezi kimoja kwa skrini zote badala ya kimoja kwa kila skrini. "
+"Vidhibiti vya utofauti na RGB hufichwa wakati skrini zinadhibitiwa pamoja."
+
+#. Translators: The on-screen feedback is the popup that shows the level
+#. when brightness changes.
+#: src/preferences/preferencePages.js
+msgid "Show percentages beside sliders and in on-screen feedback"
+msgstr ""
+"Onyesha asilimia kando ya vitelezi na katika mrejesho unaoonekana kwenye "
+"skrini"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Skip the power-state check and query every monitor. Enable only when a "
+"working monitor is missing."
+msgstr ""
+"Ruka ukaguzi wa hali ya nishati na uombe taarifa kutoka kwa kila monita. "
+"Washa chaguo hili ikiwa tu monita inayofanya kazi haionekani."
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Some monitors turn the backlight off at 0% and may be difficult to recover"
+msgstr ""
+"Baadhi ya monita huzima mwanga wa nyuma kwenye 0% na huenda ikawa vigumu "
+"kuzirejesha"
+
+#. Translators: Keep the code in parentheses.
+#: src/preferences/preferencePages.js
+msgid "Standard (0x10)"
+msgstr "Kawaida (0x10)"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"The defaults work for most monitors. Change these only to diagnose "
+"compatibility or communication problems."
+msgstr ""
+"Mipangilio ya chaguo-msingi hufanya kazi kwa monita nyingi. Badilisha "
+"mipangilio hii tu ili kubaini chanzo cha matatizo ya ulinganifu au "
+"mawasiliano."
+
+#. Translators: Use the name that GNOME Shell's own translation gives
+#. the top bar.
+#: src/preferences/preferencePages.js
+msgid "Top bar"
+msgstr "Upau wa Juu"
+
+#: src/preferences/preferencePages.js
+msgid "Troubleshooting"
+msgstr "Utatuzi wa Matatizo"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Wait after the latest control change before sending it to the monitor. "
+"Higher values combine rapid changes into fewer commands but feel less "
+"immediate."
+msgstr ""
+"Muda wa kusubiri baada ya badiliko la mwisho la kidhibiti kabla ya kulituma "
+"kwa monita. Thamani za juu zaidi huchanganya mabadiliko ya haraka kuwa amri "
+"chache, lakini monita hujibu polepole zaidi."
+
+#. Translators: Keep “ddcutil”, the name of a program.
+#: src/preferences/preferencePages.js
+msgid "ddcutil executable (default: ddcutil)"
+msgstr "Programu ya ddcutil (Chaguo-msingi: ddcutil)"
+
+#: src/preferences/rowBinders.js
+msgid "Another shortcut of this extension already uses these keys"
+msgstr "Njia nyingine ya mkato ya kiendelezi hiki tayari inatumia vitufe hivi"
+
+#: src/preferences/rowBinders.js
+msgid ""
+"Invalid shell quoting. Close any open quotes or remove a trailing escape."
+msgstr ""
+"Matumizi ya alama za nukuu katika shell si sahihi. Funga alama za nukuu "
+"zilizo wazi au ondoa alama ya escape iliyo mwishoni."
+
+#: src/preferences/shortcutWidget.js src/preferences/shortcutWidget.ui
+msgid "Enter the new shortcut"
+msgstr "Weka njia mpya ya mkato"
+
+#: src/preferences/shortcutWidget.js
+msgid "Reserved or invalid binding"
+msgstr "Njia ya mkato iliyotengwa au isiyo sahihi"
+
+#: src/preferences/shortcutWidget.ui
+msgid "Change Shortcut"
+msgstr "Badilisha njia ya mkato"
+
+#: src/preferences/shortcutWidget.ui
+msgid "Clear Shortcut"
+msgstr "Futa njia ya mkato"
+
+#. Shown in place of a keyboard shortcut when none is set.
+#: src/preferences/shortcutWidget.ui
+msgid "Disabled"
+msgstr "Imezimwa"
+
+#. Esc is the Escape key; name it as keyboards in your language label it.
+#: src/preferences/shortcutWidget.ui
+msgid "Press Esc to cancel"
+msgstr "Bonyeza Esc ili kughairi"
+
+#: src/preferences/shortcutWidget.ui
+msgid "Set Shortcut"
+msgstr "Weka Njia ya Mkato"
+
+#: src/runtime/brightnessRuntime.js
+msgid "Another extension already registered a shortcut with the same name"
+msgstr "Kiendelezi kingine tayari kimesajili njia ya mkato yenye jina sawa"
+
+#: src/runtime/brightnessRuntime.js
+msgid "Could not register a brightness shortcut"
+msgstr "Imeshindwa kusajili njia ya mkato ya mwangaza"
+
+#: src/ui/brightnessMenuController.js
+msgid "Could not change monitor setting"
+msgstr "Imeshindwa kubadilisha mpangilio wa monita"
+
+#: src/ui/brightnessMenuController.js
+msgid "The display rejected the command"
+msgstr "Skrini imekataa amri"
+
+#. Translators: A display's name and its brightness in the on-screen feedback,
+#. joined by a middle dot, such as “Dell · DP-1 · 70%”.
+#. Translators: A display's brand and where it is connected, joined by a middle dot, such
+#. as “Dell · DP-1”.
+#: src/ui/brightnessOsd.js src/ui/displayLabel.js
+#, javascript-format
+msgid "%1$s · %2$s"
+msgstr "%1$s · %2$s"
+
+#: src/ui/dialog/installDdcutilDialog.js src/ui/dialog/logDialog.js
+msgid "OK"
+msgstr "Sawa"
+
+#. Translators: Ctrl+C is the copy shortcut; name the keys as keyboards in your
+#. language label them.
+#: src/ui/dialog/installDdcutilDialog.js
+msgid "Select the text below and press Ctrl+C to copy it"
+msgstr ""
+"Chagua maandishi yaliyo hapa chini, kisha ubonyeze Ctrl+C ili kuyanakili"
+
+#: src/ui/dialog/installDdcutilDialog.js
+msgid "ddcutil installation instructions"
+msgstr "Maelekezo ya kusakinisha ddcutil"
+
+#: src/ui/dialog/installInstructions.js
+msgid "1) Install ddcutil"
+msgstr "1) Sakinisha ddcutil"
+
+#: src/ui/dialog/installInstructions.js
+msgid "2) Verify display access"
+msgstr "2) Thibitisha ufikiaji wa skrini"
+
+#: src/ui/dialog/installInstructions.js
+msgid "3) Apply only the fixes indicated by the diagnostics"
+msgstr "3) Tumia tu marekebisho yanayoonyeshwa na uchunguzi"
+
+#. Translators: Keep "i2c", extraGroups and the file name unchanged.
+#: src/ui/dialog/installInstructions.js
+msgid "Add \"i2c\" to your user's extraGroups in configuration.nix."
+msgstr ""
+"Ongeza \"i2c\" kwenye extraGroups ya mtumiaji wako katika configuration.nix."
+
+#. Translators: Keep pkgs.ddcutil, environment.systemPackages and the command after
+#. “run:” unchanged.
+#: src/ui/dialog/installInstructions.js
+msgid ""
+"Add pkgs.ddcutil to environment.systemPackages, then run: sudo nixos-rebuild "
+"switch"
+msgstr ""
+"Ongeza pkgs.ddcutil kwenye environment.systemPackages, kisha uendeshe: sudo "
+"nixos-rebuild switch"
+
+#. Translators: %s is the name of the Linux distribution.
+#: src/ui/dialog/installInstructions.js
+#, javascript-format
+msgid "Detected distro: %s"
+msgstr "Distro iliyogunduliwa: %s"
+
+#. Translators: Keep the address unchanged.
+#: src/ui/dialog/installInstructions.js
+msgid "For distro-specific help: https://www.ddcutil.com/i2c_permissions/"
+msgstr ""
+"Kwa usaidizi maalum wa distro: https://www.ddcutil.com/i2c_permissions/"
+
+#. Translators: Keep “i2c-dev”, the name of a kernel module.
+#: src/ui/dialog/installInstructions.js
+msgid "If diagnostics report that i2c-dev is unavailable:"
+msgstr "Ikiwa uchunguzi unaripoti kwamba i2c-dev haipatikani:"
+
+#. Translators: Keep “i2c”, the name of a user group, and “ddcutil”, the name of a
+#. program.
+#: src/ui/dialog/installInstructions.js
+msgid ""
+"If your distro uses the i2c group and ddcutil reports a permission error:"
+msgstr ""
+"Ikiwa distro yako inatumia kikundi cha i2c na ddcutil inaripoti hitilafu ya "
+"ruhusa:"
+
+#. Translators: Keep ddcutil and the names of the package managers.
+#: src/ui/dialog/installInstructions.js
+msgid ""
+"Install ddcutil with your distro package manager (apt, dnf, pacman, zypper, "
+"…)."
+msgstr ""
+"Sakinisha ddcutil kwa kidhibiti vifurushi cha distro yako (apt, dnf, pacman, "
+"zypper, n.k.)."
+
+#: src/ui/dialog/installInstructions.js
+msgid "Log out and back in, or reboot, if display access is still blocked."
+msgstr ""
+"Toka kwenye kipindi na uingie tena, au uanzishe upya kompyuta, ikiwa "
+"ufikiaji wa skrini bado umezuiwa."
+
+#: src/ui/dialog/installInstructions.js
+msgid "Recent distro packages normally install the required udev rules."
+msgstr ""
+"Vifurushi vya hivi karibuni vya distro kwa kawaida husakinisha sheria za "
+"udev zinazohitajika."
+
+#: src/ui/dialog/installInstructions.js
+msgid "Run the second command only if detection fails."
+msgstr "Endesha amri ya pili tu ikiwa ugunduzi utashindwa."
+
+#. Translators: Keep the command unchanged.
+#: src/ui/dialog/installInstructions.js
+msgid "Run: sudo nixos-rebuild switch"
+msgstr "Endesha: sudo nixos-rebuild switch"
+
+#. Translators: Keep the setting and the file name unchanged.
+#: src/ui/dialog/installInstructions.js
+msgid "Set hardware.i2c.enable = true in configuration.nix."
+msgstr "Weka hardware.i2c.enable = true katika configuration.nix."
+
+#: src/ui/dialog/installInstructions.js
+msgid "Then log out and back in."
+msgstr "Kisha toka kwenye kipindi na uingie tena."
+
+#. Translators: Shown as the distribution when it has no name.
+#: src/ui/dialog/installInstructions.js
+msgid "Unknown"
+msgstr "Haijulikani"
+
+#: src/ui/dialog/logDialog.js
+msgid "Clear Log"
+msgstr "Futa kumbukumbu"
+
+#: src/ui/dialog/logDialog.js
+msgid "Extension log text"
+msgstr "Maandishi ya kumbukumbu za kiendelezi"
+
+#: src/ui/dialog/logDialog.js
+msgid "No log entries yet"
+msgstr "Bado hakuna maingizo ya kumbukumbu"
+
+#. Translators: Ctrl+C is the copy shortcut; name the keys as keyboards in your
+#. language label them.
+#: src/ui/dialog/logDialog.js
+msgid ""
+"Select the log text and press Ctrl+C to copy it. Review monitor identifiers "
+"before sharing."
+msgstr ""
+"Chagua maandishi ya kumbukumbu, kisha ubonyeze Ctrl+C ili kuyanakili. Kagua "
+"vitambulishi vya monita kabla ya kushiriki."
+
+#. Translators: The title of the extension's notifications, not the extension's name;
+#. translate it.
+#. Translators: The top bar button's name for screen readers, not the extension's name;
+#. translate it.
+#: src/ui/dialog/troubleshootingDialogManager.js
+#: src/ui/screenBrightnessPanelMenu.js
+msgid "Adjust Display Brightness"
+msgstr "Rekebisha Mwangaza wa Skrini"
+
+#. Translators: Keep the command in quotes unchanged.
+#: src/ui/dialog/troubleshootingDialogManager.js
+msgid "An extension action failed. Check \"journalctl /usr/bin/gnome-shell\"."
+msgstr ""
+"Kitendo cha kiendelezi kimeshindwa. Endesha amri “journalctl /usr/bin/gnome-"
+"shell” ili uangalie kumbukumbu."
+
+#. Translators: A monitor name followed by where it is connected.
+#: src/ui/displayLabel.js
+#, javascript-format
+msgid "%1$s (%2$s)"
+msgstr "%1$s (%2$s)"
+
+#. Translators: The name of a laptop's screen or another built-in display, shown above its
+#. controls and in the on-screen feedback. Screen readers also read it as %s in
+#. “Brightness for %s”.
+#: src/ui/displayLabel.js
+msgid "Built-in display"
+msgstr "Skrini iliyojengwa ndani"
+
+#. Translators: Where a monitor is connected when its connector is unknown; %s is the number
+#. of its I2C bus. Keep “I2C”.
+#: src/ui/displayLabel.js
+#, javascript-format
+msgid "I2C bus %s"
+msgstr "Bus ya I2C %s"
+
+#: src/ui/linkToggleButton.js
+msgid "Link displays"
+msgstr "Dhibiti skrini pamoja"
+
+#. Translators: The title of the slider that sets every display while they are
+#. linked.
+#: src/ui/menu/brightnessMenuView.js
+#: src/ui/quickSettings/quickSettingsSliders.js
+msgid "All displays"
+msgstr "Skrini zote"
+
+#: src/ui/menu/brightnessMenuView.js
+msgid "All monitors are hidden in Settings"
+msgstr "Monita zote zimefichwa katika Mipangilio"
+
+#: src/ui/menu/brightnessMenuView.js
+#: src/ui/quickSettings/quickSettingsSliders.js
+msgid "Brightness for all displays"
+msgstr "Mwangaza wa skrini zote"
+
+#: src/ui/menu/brightnessMenuView.js
+msgid "Could not detect monitors via ddcutil"
+msgstr "Imeshindwa kugundua monita kupitia ddcutil"
+
+#. Translators: %s is the error that ddcutil reported, in English.
+#: src/ui/menu/brightnessMenuView.js
+#, javascript-format
+msgid "Could not detect monitors: %s"
+msgstr "Imeshindwa kugundua monita: %s"
+
+#: src/ui/menu/brightnessMenuView.js
+msgid "Loading displays…"
+msgstr "Inatafuta skrini…"
+
+#: src/ui/menu/brightnessMenuView.js
+msgid "No monitors detected"
+msgstr "Hakuna monita iliyogunduliwa"
+
+#: src/ui/menu/brightnessMenuView.js
+msgid "Reload Displays"
+msgstr "Pakia upya orodha ya skrini"
+
+#. Translators: A menu item that opens the extension's preferences.
+#: src/ui/menu/brightnessMenuView.js
+msgid "Settings"
+msgstr "Mipangilio"
+
+#. Translators: Keep “ddcutil”, the name of a program.
+#: src/ui/menu/brightnessMenuView.js
+msgid "ddcutil executable not found"
+msgstr "Programu ya ddcutil haijapatikana"
+
+#. Translators: A name for screen readers; %s is the display's accessible name, such as
+#. “DELL U2723QE (DP-1)”.
+#: src/ui/menu/sliderBuilder.js
+#, javascript-format
+msgid "Blue level for %s"
+msgstr "Kiwango cha bluu: %s"
+
+#. Translators: A name for screen readers; %s is the display's accessible name, such as
+#. “DELL U2723QE (DP-1)”.
+#: src/ui/menu/sliderBuilder.js src/ui/quickSettings/quickSettingsSliders.js
+#, javascript-format
+msgid "Brightness for %s"
+msgstr "Mwangaza: %s"
+
+#. Translators: A name for screen readers; %s is the display's accessible name, such as
+#. “DELL U2723QE (DP-1)”.
+#: src/ui/menu/sliderBuilder.js
+#, javascript-format
+msgid "Contrast for %s"
+msgstr "Utofauti: %s"
+
+#. Translators: A name for screen readers; %s is the display's accessible name, such as
+#. “DELL U2723QE (DP-1)”.
+#: src/ui/menu/sliderBuilder.js
+#, javascript-format
+msgid "Green level for %s"
+msgstr "Kiwango cha kijani: %s"
+
+#. Translators: A name for screen readers; %s is the display's accessible name, such as
+#. “DELL U2723QE (DP-1)”.
+#: src/ui/menu/sliderBuilder.js
+#, javascript-format
+msgid "Red level for %s"
+msgstr "Kiwango cha nyekundu: %s"
+
+#: src/ui/optionalControls.js
+msgid "Contrast controls unavailable"
+msgstr "Vidhibiti vya utofauti havipatikani"
+
+#: src/ui/optionalControls.js
+msgid "Could not check RGB controls"
+msgstr "Imeshindwa kukagua vidhibiti vya RGB"
+
+#: src/ui/optionalControls.js
+msgid "Could not check contrast controls"
+msgstr "Imeshindwa kukagua vidhibiti vya utofauti"
+
+#: src/ui/optionalControls.js
+msgid "Monitor controls could not be checked"
+msgstr "Vidhibiti vya monita havikuweza kukaguliwa"
+
+#: src/ui/optionalControls.js
+msgid "No compatible external display was available to check RGB controls"
+msgstr "Hakukuwa na skrini ya nje inayooana ili kukagua vidhibiti vya RGB"
+
+#: src/ui/optionalControls.js
+msgid "No compatible external display was available to check contrast controls"
+msgstr "Hakukuwa na skrini ya nje inayooana ili kukagua vidhibiti vya utofauti"
+
+#: src/ui/optionalControls.js
+msgid "RGB controls unavailable"
+msgstr "Vidhibiti vya RGB havipatikani"
+
+#: src/ui/optionalControls.js
+msgid ""
+"The extension could not find compatible contrast controls on any detected "
+"monitor"
+msgstr ""
+"Kiendelezi hakikuweza kupata vidhibiti vya utofauti vinavyooana kwenye "
+"monita yoyote iliyogunduliwa"
+
+#: src/ui/optionalControls.js
+msgid ""
+"The extension could not find compatible red, green, or blue controls on any "
+"detected monitor"
+msgstr ""
+"Kiendelezi hakikuweza kupata vidhibiti vya nyekundu, kijani au bluu "
+"vinavyooana kwenye monita yoyote iliyogunduliwa"
+
+#: src/ui/quickSettings/screenBrightnessSystemIndicator.js
+msgid "Display Brightness"
+msgstr "Mwangaza wa Skrini"
+
+#. Translators: The subtitle of the Quick Settings tile.
+#: src/ui/quickSettings/screenBrightnessSystemIndicator.js
+msgid "Monitor controls"
+msgstr "Vidhibiti vya monita"
+
+#. Translators: A level in percent, such as “70%”, beside a slider and in the on-screen
+#. feedback.
+#: src/ui/slider/formatPercent.js
+#, javascript-format
+msgid "%d%%"
+msgstr "%d%%"
+
+#~ msgid "Check the GNOME Shell log for details"
+#~ msgstr "Angalia kumbukumbu za GNOME Shell kwa maelezo"
+
+#~ msgid "Could not add the brightness controls to Quick Settings"
+#~ msgstr ""
+#~ "Imeshindwa kuongeza vidhibiti vya mwangaza kwenye Mipangilio ya Haraka"
+
+#~ msgid "Could not add the brightness controls to the top bar"
+#~ msgstr "Imeshindwa kuongeza vidhibiti vya mwangaza kwenye upau wa juu"
+
+#~ msgid "No compatible brightness controls detected"
+#~ msgstr "Hakuna vidhibiti vya mwangaza vinavyooana vilivyogunduliwa"
+
+#~ msgid "Selectable text"
+#~ msgstr "Maandishi yanayoweza kuchaguliwa"
+
+#~ msgid "Show Monitor Names"
+#~ msgstr "Onyesha Majina ya Monita"
+
+#~ msgid ""
+#~ "Show each display's name on its controls and in the on-screen feedback"
+#~ msgstr ""
+#~ "Onyesha jina la kila skrini kwenye vidhibiti vyake na katika mrejesho "
+#~ "unaoonekana kwenye skrini"
+
+#~ msgid ""
+#~ "The existing indicator remains active. Check the GNOME Shell log for "
+#~ "details."
+#~ msgstr ""
+#~ "Kiashiria kilichopo bado kinatumika. Angalia kumbukumbu za GNOME Shell "
+#~ "kwa maelezo."

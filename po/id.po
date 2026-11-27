@@ -1,0 +1,750 @@
+# Machine translation, not yet reviewed by a native speaker. Corrections are welcome.
+# Indonesian translation of gnome-extension-brightness2@bruno.englert.gitlab.com.
+# Copyright (C) 2021 Bruno Englert
+# This file is distributed under the same license as the gnome-extension-brightness2@bruno.englert.gitlab.com package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-extension-brightness2@bruno.englert.gitlab.com\n"
+"Report-Msgid-Bugs-To: https://github.com/englertbruno/"
+"gnome_extension_ddp_brightness/issues\n"
+"PO-Revision-Date: 2026-11-25 18:54+0100\n"
+"Last-Translator: Machine translation\n"
+"Language-Team: id\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Review-Status: machine\n"
+
+#: src/preferences/monitorSwitchesRow.js
+msgid "External monitors appear here after the extension detects them"
+msgstr "Monitor eksternal akan muncul di sini setelah ekstensi mendeteksinya"
+
+#: src/preferences/monitorSwitchesRow.js
+msgid "No monitors detected yet"
+msgstr "Belum ada monitor yang terdeteksi"
+
+#: src/preferences/preferencePages.js
+msgid "Add per-display controls for monitors that report contrast support"
+msgstr ""
+"Tambahkan kontrol per layar untuk monitor yang melaporkan dukungan kontras"
+
+#: src/preferences/preferencePages.js
+msgid "Add per-display red, green, and blue controls when supported"
+msgstr "Tambahkan kontrol merah, hijau, dan biru per layar jika didukung"
+
+#. Translators: Quote the menu item as you translated it.
+#: src/preferences/preferencePages.js
+msgid "Add “Logs” to the brightness menu"
+msgstr "Tambahkan \"Log\" ke menu kecerahan"
+
+#: src/preferences/preferencePages.js
+msgid "Allow 0% Brightness"
+msgstr "Izinkan Kecerahan 0%"
+
+#. Translators: Keep the code in parentheses.
+#: src/preferences/preferencePages.js
+msgid "Alternative (0x6B)"
+msgstr "Alternatif (0x6B)"
+
+#: src/preferences/preferencePages.js
+msgid "Appearance"
+msgstr "Penampilan"
+
+#: src/preferences/preferencePages.js
+msgid "Automatic"
+msgstr "Otomatis"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Automatic is recommended. It tries standard DDC/CI brightness (VCP 0x10), "
+"then alternative backlight control (VCP 0x6B)."
+msgstr ""
+"\"Otomatis\" disarankan. Metode ini mencoba kontrol kecerahan standar "
+"melalui DDC/CI (VCP 0x10), lalu kontrol cahaya latar alternatif (VCP 0x6B)."
+
+#: src/preferences/preferencePages.js
+msgid "Both shortcuts adjust all detected displays"
+msgstr "Kedua pintasan menyesuaikan semua layar yang terdeteksi"
+
+#: src/preferences/preferencePages.js
+msgid "Choose which external monitors the extension controls"
+msgstr "Pilih monitor eksternal mana yang dikendalikan oleh ekstensi"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Contrast support could not be checked because no compatible external display "
+"was available. Connect a monitor, then turn this option off and on to retry."
+msgstr ""
+"Dukungan kontras tidak dapat diperiksa karena tidak ada layar eksternal "
+"kompatibel yang tersedia. Sambungkan monitor, kemudian matikan lalu nyalakan "
+"kembali opsi ini untuk mencoba lagi."
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Contrast support could not be checked. Turn this option off and on to retry."
+msgstr ""
+"Dukungan kontras tidak dapat diperiksa. Matikan lalu nyalakan kembali opsi "
+"ini untuk mencoba lagi."
+
+#: src/preferences/preferencePages.js
+msgid "Control the built-in display alongside external monitors"
+msgstr "Kendalikan layar bawaan bersama monitor eksternal"
+
+#: src/preferences/preferencePages.js
+msgid "Decrease brightness of all displays"
+msgstr "Turunkan Kecerahan Semua Layar"
+
+#: src/preferences/preferencePages.js
+msgid "Detailed Logging"
+msgstr "Pencatatan Log Terperinci"
+
+#. Translators: The title of a section of the preferences.
+#. Translators: The title of the menu's display controls, beside the button that
+#. links the displays.
+#: src/preferences/preferencePages.js src/ui/menu/brightnessMenuView.js
+msgid "Displays"
+msgstr "Layar"
+
+#: src/preferences/preferencePages.js
+msgid "External Monitors"
+msgstr "Monitor Eksternal"
+
+#: src/preferences/preferencePages.js
+msgid "External monitor brightness method"
+msgstr "Metode Pengaturan Kecerahan Monitor Eksternal"
+
+#: src/preferences/preferencePages.js
+msgid "External monitor update delay (ms)"
+msgstr "Jeda Pembaruan Monitor Eksternal (ms)"
+
+#: src/preferences/preferencePages.js
+msgid "Extra Controls"
+msgstr "Kontrol Tambahan"
+
+#: src/preferences/preferencePages.js
+msgid "Extra ddcutil options (optional)"
+msgstr "Opsi ddcutil Tambahan (Opsional)"
+
+#: src/preferences/preferencePages.js
+msgid "Include Built-In Display"
+msgstr "Sertakan Layar Bawaan"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Include ddcutil diagnostics in the troubleshooting log. They may contain "
+"monitor identifiers."
+msgstr ""
+"Sertakan diagnostik ddcutil dalam log pemecahan masalah. Diagnostik ini "
+"mungkin berisi pengenal monitor."
+
+#: src/preferences/preferencePages.js
+msgid "Increase brightness of all displays"
+msgstr "Naikkan Kecerahan Semua Layar"
+
+#: src/preferences/preferencePages.js
+msgid "Indicator location"
+msgstr "Lokasi Indikator"
+
+#: src/preferences/preferencePages.js
+msgid "Keyboard Shortcuts"
+msgstr "Pintasan Papan Ketik"
+
+#: src/preferences/preferencePages.js
+msgid "Keyboard and Mouse"
+msgstr "Papan Ketik dan Tetikus"
+
+#: src/preferences/preferencePages.js
+msgid "Link Displays"
+msgstr "Tautkan Layar"
+
+#. Translators: A menu item that opens the troubleshooting log.
+#: src/preferences/preferencePages.js src/ui/menu/brightnessMenuView.js
+msgid "Logs"
+msgstr "Log"
+
+#: src/preferences/preferencePages.js
+msgid "Monitor Communication"
+msgstr "Komunikasi Monitor"
+
+#: src/preferences/preferencePages.js
+msgid "Mouse Wheel"
+msgstr "Roda Tetikus"
+
+#: src/preferences/preferencePages.js
+msgid "Mouse-wheel step (%)"
+msgstr "Langkah Roda Tetikus (%)"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"No compatible RGB controls were available on the last check. Turn this "
+"option off and on to check again."
+msgstr ""
+"Tidak ada kontrol RGB kompatibel yang tersedia pada pemeriksaan terakhir. "
+"Matikan lalu nyalakan kembali opsi ini untuk memeriksa lagi."
+
+#: src/preferences/preferencePages.js
+msgid ""
+"No compatible contrast controls were available on the last check. Turn this "
+"option off and on to check again."
+msgstr ""
+"Tidak ada kontrol kontras kompatibel yang tersedia pada pemeriksaan "
+"terakhir. Matikan lalu nyalakan kembali opsi ini untuk memeriksa lagi."
+
+#: src/preferences/preferencePages.js
+msgid "Percentage points changed per shortcut press"
+msgstr ""
+"Perubahan kecerahan dalam poin persentase setiap kali tombol pintasan ditekan"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Percentage points changed per wheel notch, on all displays. Touchpad "
+"scrolling is proportional."
+msgstr ""
+"Perubahan kecerahan semua layar dalam poin persentase untuk setiap langkah "
+"roda tetikus. Pada lapak sentuh, perubahan kecerahan sebanding dengan "
+"guliran."
+
+#: src/preferences/preferencePages.js
+msgid "Query Sleeping Displays"
+msgstr "Minta Data dari Layar dalam Mode Tidur"
+
+#. Translators: Use the name that GNOME Shell's own translation gives
+#. Quick Settings.
+#: src/preferences/preferencePages.js
+msgid "Quick Settings"
+msgstr "Pengaturan Cepat"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"RGB support could not be checked because no compatible external display was "
+"available. Connect a monitor, then turn this option off and on to retry."
+msgstr ""
+"Dukungan RGB tidak dapat diperiksa karena tidak ada layar eksternal "
+"kompatibel yang tersedia. Sambungkan monitor, kemudian matikan lalu nyalakan "
+"kembali opsi ini untuk mencoba lagi."
+
+#: src/preferences/preferencePages.js
+msgid "RGB support could not be checked. Turn this option off and on to retry."
+msgstr ""
+"Dukungan RGB tidak dapat diperiksa. Matikan lalu nyalakan kembali opsi ini "
+"untuk mencoba lagi."
+
+#: src/preferences/preferencePages.js
+msgid "Shortcut step (%)"
+msgstr "Langkah Pintasan (%)"
+
+#: src/preferences/preferencePages.js
+msgid "Show Contrast Controls"
+msgstr "Tampilkan Kontrol Kontras"
+
+#: src/preferences/preferencePages.js
+msgid "Show Log Menu Item"
+msgstr "Tampilkan Butir Menu untuk Membuka Log"
+
+#: src/preferences/preferencePages.js
+msgid "Show On-Screen Feedback"
+msgstr "Tampilkan Umpan Balik di Layar"
+
+#: src/preferences/preferencePages.js
+msgid "Show Percentages"
+msgstr "Tampilkan Persentase"
+
+#: src/preferences/preferencePages.js
+msgid "Show RGB Controls"
+msgstr "Tampilkan Kontrol RGB"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Show a menu in the top bar, or brightness sliders and a menu tile in Quick "
+"Settings"
+msgstr ""
+"Tampilkan menu di bilah atas, atau penggeser kecerahan dan ubin menu di "
+"Pengaturan Cepat"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Show extension feedback. GNOME may still show feedback for the built-in "
+"display."
+msgstr ""
+"Tampilkan umpan balik ekstensi. GNOME mungkin tetap menampilkan umpan balik "
+"untuk layar bawaan."
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Show one slider for all displays instead of one for each. Contrast and RGB "
+"controls are hidden while displays are linked."
+msgstr ""
+"Tampilkan satu penggeser untuk semua layar, bukan satu untuk masing-masing. "
+"Kontrol kontras dan RGB disembunyikan selama layar ditautkan."
+
+#. Translators: The on-screen feedback is the popup that shows the level
+#. when brightness changes.
+#: src/preferences/preferencePages.js
+msgid "Show percentages beside sliders and in on-screen feedback"
+msgstr ""
+"Tampilkan persentase di samping penggeser dan pada umpan balik di layar"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Skip the power-state check and query every monitor. Enable only when a "
+"working monitor is missing."
+msgstr ""
+"Lewati pemeriksaan status daya dan minta data dari setiap monitor. Aktifkan "
+"hanya jika monitor yang berfungsi tidak muncul."
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Some monitors turn the backlight off at 0% and may be difficult to recover"
+msgstr ""
+"Beberapa monitor mematikan cahaya latar pada 0% dan mungkin sulit dipulihkan"
+
+#. Translators: Keep the code in parentheses.
+#: src/preferences/preferencePages.js
+msgid "Standard (0x10)"
+msgstr "Standar (0x10)"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"The defaults work for most monitors. Change these only to diagnose "
+"compatibility or communication problems."
+msgstr ""
+"Nilai baku berfungsi untuk sebagian besar monitor. Ubah nilai ini hanya "
+"untuk mendiagnosis masalah kompatibilitas atau komunikasi."
+
+#. Translators: Use the name that GNOME Shell's own translation gives
+#. the top bar.
+#: src/preferences/preferencePages.js
+msgid "Top bar"
+msgstr "Bilah Atas"
+
+#: src/preferences/preferencePages.js
+msgid "Troubleshooting"
+msgstr "Pemecahan Masalah"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Wait after the latest control change before sending it to the monitor. "
+"Higher values combine rapid changes into fewer commands but feel less "
+"immediate."
+msgstr ""
+"Jeda dari perubahan pengaturan terakhir hingga perubahan itu dikirim ke "
+"monitor. Nilai yang lebih tinggi menggabungkan perubahan beruntun sehingga "
+"lebih sedikit perintah dikirim, tetapi respons terasa lebih lambat."
+
+#. Translators: Keep “ddcutil”, the name of a program.
+#: src/preferences/preferencePages.js
+msgid "ddcutil executable (default: ddcutil)"
+msgstr "Berkas Program ddcutil (Baku: ddcutil)"
+
+#: src/preferences/rowBinders.js
+msgid "Another shortcut of this extension already uses these keys"
+msgstr "Pintasan lain dari ekstensi ini sudah memakai tombol-tombol ini"
+
+#: src/preferences/rowBinders.js
+msgid ""
+"Invalid shell quoting. Close any open quotes or remove a trailing escape."
+msgstr ""
+"Pengutipan shell tidak valid. Tutup tanda kutip yang masih terbuka atau "
+"hapus karakter escape di akhir."
+
+#: src/preferences/shortcutWidget.js src/preferences/shortcutWidget.ui
+msgid "Enter the new shortcut"
+msgstr "Masukkan pintasan baru"
+
+#: src/preferences/shortcutWidget.js
+msgid "Reserved or invalid binding"
+msgstr "Kombinasi tombol dicadangkan atau tidak valid"
+
+#: src/preferences/shortcutWidget.ui
+msgid "Change Shortcut"
+msgstr "Ubah pintasan"
+
+#: src/preferences/shortcutWidget.ui
+msgid "Clear Shortcut"
+msgstr "Hapus pintasan"
+
+#. Shown in place of a keyboard shortcut when none is set.
+#: src/preferences/shortcutWidget.ui
+msgid "Disabled"
+msgstr "Dimatikan"
+
+#. Esc is the Escape key; name it as keyboards in your language label it.
+#: src/preferences/shortcutWidget.ui
+msgid "Press Esc to cancel"
+msgstr "Tekan Esc untuk membatalkan"
+
+#: src/preferences/shortcutWidget.ui
+msgid "Set Shortcut"
+msgstr "Atur Pintasan"
+
+#: src/runtime/brightnessRuntime.js
+msgid "Another extension already registered a shortcut with the same name"
+msgstr "Ekstensi lain sudah mendaftarkan pintasan dengan nama yang sama"
+
+#: src/runtime/brightnessRuntime.js
+msgid "Could not register a brightness shortcut"
+msgstr "Tidak dapat mendaftarkan pintasan kecerahan"
+
+#: src/ui/brightnessMenuController.js
+msgid "Could not change monitor setting"
+msgstr "Tidak dapat mengubah pengaturan monitor"
+
+#: src/ui/brightnessMenuController.js
+msgid "The display rejected the command"
+msgstr "Layar menolak perintah tersebut"
+
+#. Translators: A display's name and its brightness in the on-screen feedback,
+#. joined by a middle dot, such as “Dell · DP-1 · 70%”.
+#. Translators: A display's brand and where it is connected, joined by a middle dot, such
+#. as “Dell · DP-1”.
+#: src/ui/brightnessOsd.js src/ui/displayLabel.js
+#, javascript-format
+msgid "%1$s · %2$s"
+msgstr "%1$s · %2$s"
+
+#: src/ui/dialog/installDdcutilDialog.js src/ui/dialog/logDialog.js
+msgid "OK"
+msgstr "OK"
+
+#. Translators: Ctrl+C is the copy shortcut; name the keys as keyboards in your
+#. language label them.
+#: src/ui/dialog/installDdcutilDialog.js
+msgid "Select the text below and press Ctrl+C to copy it"
+msgstr "Pilih teks di bawah ini lalu tekan Ctrl+C untuk menyalinnya"
+
+#: src/ui/dialog/installDdcutilDialog.js
+msgid "ddcutil installation instructions"
+msgstr "Petunjuk pemasangan ddcutil"
+
+#: src/ui/dialog/installInstructions.js
+msgid "1) Install ddcutil"
+msgstr "1) Pasang ddcutil"
+
+#: src/ui/dialog/installInstructions.js
+msgid "2) Verify display access"
+msgstr "2) Periksa akses ke layar"
+
+#: src/ui/dialog/installInstructions.js
+msgid "3) Apply only the fixes indicated by the diagnostics"
+msgstr "3) Terapkan hanya perbaikan yang ditunjukkan oleh diagnostik"
+
+#. Translators: Keep "i2c", extraGroups and the file name unchanged.
+#: src/ui/dialog/installInstructions.js
+msgid "Add \"i2c\" to your user's extraGroups in configuration.nix."
+msgstr "Tambahkan \"i2c\" ke extraGroups pengguna Anda di configuration.nix."
+
+#. Translators: Keep pkgs.ddcutil, environment.systemPackages and the command after
+#. “run:” unchanged.
+#: src/ui/dialog/installInstructions.js
+msgid ""
+"Add pkgs.ddcutil to environment.systemPackages, then run: sudo nixos-rebuild "
+"switch"
+msgstr ""
+"Tambahkan pkgs.ddcutil ke environment.systemPackages, lalu jalankan: sudo "
+"nixos-rebuild switch"
+
+#. Translators: %s is the name of the Linux distribution.
+#: src/ui/dialog/installInstructions.js
+#, javascript-format
+msgid "Detected distro: %s"
+msgstr "Distro terdeteksi: %s"
+
+#. Translators: Keep the address unchanged.
+#: src/ui/dialog/installInstructions.js
+msgid "For distro-specific help: https://www.ddcutil.com/i2c_permissions/"
+msgstr "Untuk bantuan khusus distro: https://www.ddcutil.com/i2c_permissions/"
+
+#. Translators: Keep “i2c-dev”, the name of a kernel module.
+#: src/ui/dialog/installInstructions.js
+msgid "If diagnostics report that i2c-dev is unavailable:"
+msgstr "Jika diagnostik melaporkan bahwa i2c-dev tidak tersedia:"
+
+#. Translators: Keep “i2c”, the name of a user group, and “ddcutil”, the name of a
+#. program.
+#: src/ui/dialog/installInstructions.js
+msgid ""
+"If your distro uses the i2c group and ddcutil reports a permission error:"
+msgstr "Jika distro Anda memakai grup i2c dan ddcutil melaporkan galat izin:"
+
+#. Translators: Keep ddcutil and the names of the package managers.
+#: src/ui/dialog/installInstructions.js
+msgid ""
+"Install ddcutil with your distro package manager (apt, dnf, pacman, zypper, "
+"…)."
+msgstr ""
+"Pasang ddcutil dengan manajer paket distro Anda (apt, dnf, pacman, zypper, "
+"dll.)."
+
+#: src/ui/dialog/installInstructions.js
+msgid "Log out and back in, or reboot, if display access is still blocked."
+msgstr ""
+"Log keluar lalu log masuk kembali, atau mulai ulang komputer, jika akses ke "
+"layar masih diblokir."
+
+#: src/ui/dialog/installInstructions.js
+msgid "Recent distro packages normally install the required udev rules."
+msgstr "Paket distro terkini biasanya memasang aturan udev yang diperlukan."
+
+#: src/ui/dialog/installInstructions.js
+msgid "Run the second command only if detection fails."
+msgstr "Jalankan perintah kedua hanya jika deteksi gagal."
+
+#. Translators: Keep the command unchanged.
+#: src/ui/dialog/installInstructions.js
+msgid "Run: sudo nixos-rebuild switch"
+msgstr "Jalankan: sudo nixos-rebuild switch"
+
+#. Translators: Keep the setting and the file name unchanged.
+#: src/ui/dialog/installInstructions.js
+msgid "Set hardware.i2c.enable = true in configuration.nix."
+msgstr "Atur hardware.i2c.enable = true di configuration.nix."
+
+#: src/ui/dialog/installInstructions.js
+msgid "Then log out and back in."
+msgstr "Lalu log keluar dan log masuk kembali."
+
+#. Translators: Shown as the distribution when it has no name.
+#: src/ui/dialog/installInstructions.js
+msgid "Unknown"
+msgstr "Tidak diketahui"
+
+#: src/ui/dialog/logDialog.js
+msgid "Clear Log"
+msgstr "Bersihkan log"
+
+#: src/ui/dialog/logDialog.js
+msgid "Extension log text"
+msgstr "Teks log ekstensi"
+
+#: src/ui/dialog/logDialog.js
+msgid "No log entries yet"
+msgstr "Belum ada entri log"
+
+#. Translators: Ctrl+C is the copy shortcut; name the keys as keyboards in your
+#. language label them.
+#: src/ui/dialog/logDialog.js
+msgid ""
+"Select the log text and press Ctrl+C to copy it. Review monitor identifiers "
+"before sharing."
+msgstr ""
+"Pilih teks log lalu tekan Ctrl+C untuk menyalinnya. Periksa pengenal monitor "
+"sebelum membagikannya."
+
+#. Translators: The title of the extension's notifications, not the extension's name;
+#. translate it.
+#. Translators: The top bar button's name for screen readers, not the extension's name;
+#. translate it.
+#: src/ui/dialog/troubleshootingDialogManager.js
+#: src/ui/screenBrightnessPanelMenu.js
+msgid "Adjust Display Brightness"
+msgstr "Atur Kecerahan Layar"
+
+#. Translators: Keep the command in quotes unchanged.
+#: src/ui/dialog/troubleshootingDialogManager.js
+msgid "An extension action failed. Check \"journalctl /usr/bin/gnome-shell\"."
+msgstr ""
+"Salah satu tindakan ekstensi gagal. Jalankan \"journalctl /usr/bin/gnome-"
+"shell\" untuk memeriksa log."
+
+#. Translators: A monitor name followed by where it is connected.
+#: src/ui/displayLabel.js
+#, javascript-format
+msgid "%1$s (%2$s)"
+msgstr "%1$s (%2$s)"
+
+#. Translators: The name of a laptop's screen or another built-in display, shown above its
+#. controls and in the on-screen feedback. Screen readers also read it as %s in
+#. “Brightness for %s”.
+#: src/ui/displayLabel.js
+msgid "Built-in display"
+msgstr "Layar bawaan"
+
+#. Translators: Where a monitor is connected when its connector is unknown; %s is the number
+#. of its I2C bus. Keep “I2C”.
+#: src/ui/displayLabel.js
+#, javascript-format
+msgid "I2C bus %s"
+msgstr "Bus I2C %s"
+
+#: src/ui/linkToggleButton.js
+msgid "Link displays"
+msgstr "Tautkan layar"
+
+#. Translators: The title of the slider that sets every display while they are
+#. linked.
+#: src/ui/menu/brightnessMenuView.js
+#: src/ui/quickSettings/quickSettingsSliders.js
+msgid "All displays"
+msgstr "Semua layar"
+
+#: src/ui/menu/brightnessMenuView.js
+msgid "All monitors are hidden in Settings"
+msgstr "Semua monitor disembunyikan di Pengaturan"
+
+#: src/ui/menu/brightnessMenuView.js
+#: src/ui/quickSettings/quickSettingsSliders.js
+msgid "Brightness for all displays"
+msgstr "Kecerahan untuk semua layar"
+
+#: src/ui/menu/brightnessMenuView.js
+msgid "Could not detect monitors via ddcutil"
+msgstr "Tidak dapat mendeteksi monitor melalui ddcutil"
+
+#. Translators: %s is the error that ddcutil reported, in English.
+#: src/ui/menu/brightnessMenuView.js
+#, javascript-format
+msgid "Could not detect monitors: %s"
+msgstr "Tidak dapat mendeteksi monitor: %s"
+
+#: src/ui/menu/brightnessMenuView.js
+msgid "Loading displays…"
+msgstr "Memuat daftar layar…"
+
+#: src/ui/menu/brightnessMenuView.js
+msgid "No monitors detected"
+msgstr "Tidak ada monitor yang terdeteksi"
+
+#: src/ui/menu/brightnessMenuView.js
+msgid "Reload Displays"
+msgstr "Muat ulang daftar layar"
+
+#. Translators: A menu item that opens the extension's preferences.
+#: src/ui/menu/brightnessMenuView.js
+msgid "Settings"
+msgstr "Pengaturan"
+
+#. Translators: Keep “ddcutil”, the name of a program.
+#: src/ui/menu/brightnessMenuView.js
+msgid "ddcutil executable not found"
+msgstr "Program ddcutil tidak ditemukan"
+
+#. Translators: A name for screen readers; %s is the display's accessible name, such as
+#. “DELL U2723QE (DP-1)”.
+#: src/ui/menu/sliderBuilder.js
+#, javascript-format
+msgid "Blue level for %s"
+msgstr "Tingkat biru untuk %s"
+
+#. Translators: A name for screen readers; %s is the display's accessible name, such as
+#. “DELL U2723QE (DP-1)”.
+#: src/ui/menu/sliderBuilder.js src/ui/quickSettings/quickSettingsSliders.js
+#, javascript-format
+msgid "Brightness for %s"
+msgstr "Kecerahan untuk %s"
+
+#. Translators: A name for screen readers; %s is the display's accessible name, such as
+#. “DELL U2723QE (DP-1)”.
+#: src/ui/menu/sliderBuilder.js
+#, javascript-format
+msgid "Contrast for %s"
+msgstr "Kontras untuk %s"
+
+#. Translators: A name for screen readers; %s is the display's accessible name, such as
+#. “DELL U2723QE (DP-1)”.
+#: src/ui/menu/sliderBuilder.js
+#, javascript-format
+msgid "Green level for %s"
+msgstr "Tingkat hijau untuk %s"
+
+#. Translators: A name for screen readers; %s is the display's accessible name, such as
+#. “DELL U2723QE (DP-1)”.
+#: src/ui/menu/sliderBuilder.js
+#, javascript-format
+msgid "Red level for %s"
+msgstr "Tingkat merah untuk %s"
+
+#: src/ui/optionalControls.js
+msgid "Contrast controls unavailable"
+msgstr "Kontrol kontras tidak tersedia"
+
+#: src/ui/optionalControls.js
+msgid "Could not check RGB controls"
+msgstr "Tidak dapat memeriksa kontrol RGB"
+
+#: src/ui/optionalControls.js
+msgid "Could not check contrast controls"
+msgstr "Tidak dapat memeriksa kontrol kontras"
+
+#: src/ui/optionalControls.js
+msgid "Monitor controls could not be checked"
+msgstr "Kontrol monitor tidak dapat diperiksa"
+
+#: src/ui/optionalControls.js
+msgid "No compatible external display was available to check RGB controls"
+msgstr ""
+"Tidak ada layar eksternal kompatibel yang tersedia untuk memeriksa kontrol "
+"RGB"
+
+#: src/ui/optionalControls.js
+msgid "No compatible external display was available to check contrast controls"
+msgstr ""
+"Tidak ada layar eksternal kompatibel yang tersedia untuk memeriksa kontrol "
+"kontras"
+
+#: src/ui/optionalControls.js
+msgid "RGB controls unavailable"
+msgstr "Kontrol RGB tidak tersedia"
+
+#: src/ui/optionalControls.js
+msgid ""
+"The extension could not find compatible contrast controls on any detected "
+"monitor"
+msgstr ""
+"Ekstensi tidak dapat menemukan kontrol kontras yang kompatibel pada satu pun "
+"monitor yang terdeteksi"
+
+#: src/ui/optionalControls.js
+msgid ""
+"The extension could not find compatible red, green, or blue controls on any "
+"detected monitor"
+msgstr ""
+"Ekstensi tidak dapat menemukan kontrol merah, hijau, atau biru yang "
+"kompatibel pada satu pun monitor yang terdeteksi"
+
+#: src/ui/quickSettings/screenBrightnessSystemIndicator.js
+msgid "Display Brightness"
+msgstr "Kecerahan Layar"
+
+#. Translators: The subtitle of the Quick Settings tile.
+#: src/ui/quickSettings/screenBrightnessSystemIndicator.js
+msgid "Monitor controls"
+msgstr "Kontrol monitor"
+
+#. Translators: A level in percent, such as “70%”, beside a slider and in the on-screen
+#. feedback.
+#: src/ui/slider/formatPercent.js
+#, javascript-format
+msgid "%d%%"
+msgstr "%d%%"
+
+#~ msgid "Check the GNOME Shell log for details"
+#~ msgstr "Periksa log GNOME Shell untuk rinciannya"
+
+#~ msgid "Could not add the brightness controls to Quick Settings"
+#~ msgstr "Tidak dapat menambahkan kontrol kecerahan ke Pengaturan Cepat"
+
+#~ msgid "Could not add the brightness controls to the top bar"
+#~ msgstr "Tidak dapat menambahkan kontrol kecerahan ke bilah atas"
+
+#~ msgid "No compatible brightness controls detected"
+#~ msgstr "Tidak ada kontrol kecerahan kompatibel yang terdeteksi"
+
+#~ msgid "Selectable text"
+#~ msgstr "Teks yang dapat dipilih"
+
+#~ msgid "Show Monitor Names"
+#~ msgstr "Tampilkan Nama Monitor"
+
+#~ msgid ""
+#~ "Show each display's name on its controls and in the on-screen feedback"
+#~ msgstr ""
+#~ "Tampilkan nama setiap layar pada kontrolnya dan pada umpan balik di layar"
+
+#~ msgid ""
+#~ "The existing indicator remains active. Check the GNOME Shell log for "
+#~ "details."
+#~ msgstr ""
+#~ "Indikator yang ada tetap aktif. Periksa log GNOME Shell untuk rinciannya."

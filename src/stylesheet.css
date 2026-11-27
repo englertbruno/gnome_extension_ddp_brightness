@@ -1,0 +1,161 @@
+/* SPDX-FileCopyrightText: 2021 Bruno Englert
+ * SPDX-License-Identifier: GPL-2.0-or-later
+ */
+
+/*
+ * Shared rules. GNOME Shell loads stylesheet-light.css or stylesheet-dark.css
+ * for the current style; both import this file and add the RGB badge colors.
+ */
+
+/*
+ * The menu's rows with a title and the percentage above the slider, and the
+ * link toggle in its "Displays" title.
+ */
+.brightness-menu .brightness-slider-item {
+    spacing: 6px;
+}
+
+.brightness-slider-header {
+    spacing: 6px;
+}
+
+.brightness-display-label {
+    font-size: 0.6em;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: rgba(10, 10, 10, 0.9);
+    padding: 0.25em 0.45em;
+}
+
+.brightness-percent {
+    font-feature-settings: "tnum";
+}
+
+.brightness-menu .brightness-link-button {
+    padding: 0.4em;
+}
+
+.brightness-menu .brightness-link-button:checked {
+    color: -st-accent-fg-color;
+    background-color: -st-accent-color;
+}
+
+.brightness-menu .brightness-link-button:checked:hover {
+    background-color: st-lighten(-st-accent-color, 4%);
+}
+
+.brightness-menu .brightness-link-button:checked:active {
+    background-color: st-lighten(-st-accent-color, 9%);
+}
+
+/* The contrast and colour rows, with their slider and percentage on one line. */
+.brightness-labeled-slider-item {
+    min-height: 0;
+    padding-top: 2px;
+    padding-bottom: 2px;
+}
+
+/* A display's name on a row of its own, above its contrast and colour rows. */
+.brightness-display-header-item {
+    min-height: 0;
+    padding-top: 4px;
+    padding-bottom: 0px;
+}
+
+.brightness-slider-icon {
+    icon-size: 1em;
+    margin-right: 6px;
+}
+
+.brightness-slider-badge {
+    min-width: 1em;
+    text-align: center;
+    font-size: 0.75em;
+    font-weight: bold;
+    margin-right: 6px;
+}
+
+.brightness-value-label {
+    min-width: 2.2em;
+    text-align: right;
+    margin-left: 6px;
+}
+
+/* The gaps beside the slider stay beside it in a right-to-left session. */
+.brightness-slider-icon:rtl,
+.brightness-slider-badge:rtl {
+    margin-right: 0;
+    margin-left: 6px;
+}
+
+.brightness-value-label:rtl {
+    text-align: left;
+    margin-left: 0;
+    margin-right: 6px;
+}
+
+.brightness-menu {
+    min-width: 16em;
+}
+
+/*
+ * Less than Shell's padding for a quick slider's icon buttons, so that the row
+ * with the link toggle is within two pixels of the other rows' height.
+ */
+.quick-slider .brightness-link-toggle {
+    padding: 2px;
+}
+
+/*
+ * Quick Settings rows reuse Shell's quick-slider classes. Shell spaces only the
+ * row's direct child box, so the icon and slider line repeats that spacing.
+ */
+.brightness-quick-slider-label {
+    font-weight: bold;
+    padding: 0 0.409em;
+}
+
+.brightness-quick-slider-line {
+    spacing: 0.409em;
+}
+
+.brightness-log-dialog-box {
+    min-width: 30em;
+}
+
+.brightness-log-dialog-scroll {
+    max-height: 28em;
+    min-height: 16em;
+    min-width: 30em;
+    max-width: 50em;
+}
+
+.brightness-install-dialog-scroll {
+    max-height: 28em;
+    min-height: 14em;
+    min-width: 28em;
+}
+
+.brightness-log-dialog-label {
+    text-align: left;
+    font-family: monospace;
+}
+
+.brightness-install-dialog-box,
+.brightness-log-dialog-box {
+    spacing: 8px;
+}
+
+.brightness-selectable-text-hint {
+    margin-top: 4px;
+    margin-bottom: 2px;
+}
+
+.brightness-selectable-text,
+.brightness-log-dialog-label {
+    padding: 8px;
+}
+
+.brightness-selectable-text {
+    font-family: monospace;
+}

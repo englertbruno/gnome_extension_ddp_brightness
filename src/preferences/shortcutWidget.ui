@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-FileCopyrightText: 2021 Bruno Englert -->
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<interface domain="gnome-extension-brightness2@bruno.englert.gitlab.com">
+  <template class="GnomeExtensionBrightness2ShortcutWidget" parent="GtkBox">
+    <property name="spacing">6</property>
+    <signal name="notify::keybinding" handler="onKeybindingChanged" swapped="no"/>
+    <child>
+      <object class="GtkButton" id="set_button">
+        <property name="valign">center</property>
+        <property name="tooltip-text" translatable="yes">Change Shortcut</property>
+        <accessibility>
+          <property name="label" translatable="yes">Change Shortcut</property>
+        </accessibility>
+        <signal name="clicked" handler="onSetButtonClicked" swapped="no"/>
+        <property name="child">
+          <object class="GtkShortcutLabel">
+            <property name="disabled-text" translatable="yes" comments="Shown in place of a keyboard shortcut when none is set.">Disabled</property>
+            <property name="accelerator" bind-source="GnomeExtensionBrightness2ShortcutWidget" bind-property="keybinding" bind-flags="sync-create"/>
+          </object>
+        </property>
+      </object>
+    </child>
+    <child>
+      <object class="GtkButton" id="clear_button">
+        <property name="visible">False</property>
+        <property name="valign">center</property>
+        <property name="icon-name">edit-clear-symbolic</property>
+        <property name="tooltip-text" translatable="yes">Clear Shortcut</property>
+        <accessibility>
+          <property name="label" translatable="yes">Clear Shortcut</property>
+        </accessibility>
+        <signal name="clicked" handler="onClearButtonClicked" swapped="no"/>
+        <style>
+          <class name="flat"/>
+        </style>
+      </object>
+    </child>
+  </template>
+  <object class="AdwDialog" id="dialog">
+    <property name="content-width">400</property>
+    <property name="title" translatable="yes">Set Shortcut</property>
+    <property name="child">
+      <object class="AdwToolbarView">
+        <child type="top">
+          <object class="AdwHeaderBar">
+            <property name="show-start-title-buttons">False</property>
+            <property name="show-end-title-buttons">False</property>
+          </object>
+        </child>
+        <property name="content">
+          <object class="GtkBox">
+            <property name="orientation">vertical</property>
+            <property name="margin-top">12</property>
+            <property name="margin-bottom">12</property>
+            <property name="spacing">12</property>
+            <child>
+              <object class="GtkLabel" id="shortcut_info_label">
+                <property name="label" translatable="yes">Enter the new shortcut</property>
+              </object>
+            </child>
+            <child>
+              <object class="GtkImage">
+                <property name="icon-name">input-keyboard-symbolic</property>
+                <property name="pixel-size">128</property>
+              </object>
+            </child>
+            <child>
+              <object class="GtkLabel">
+                <property name="label" translatable="yes" comments="Esc is the Escape key; name it as keyboards in your language label it.">Press Esc to cancel</property>
+              </object>
+            </child>
+          </object>
+        </property>
+      </object>
+    </property>
+    <child>
+      <object class="GtkEventControllerKey">
+        <signal name="key-pressed" handler="onKeyPressed" swapped="no"/>
+      </object>
+    </child>
+  </object>
+</interface>

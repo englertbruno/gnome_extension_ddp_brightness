@@ -1,0 +1,18 @@
+/* SPDX-FileCopyrightText: 2021 Bruno Englert
+ * SPDX-License-Identifier: GPL-2.0-or-later
+ */
+
+@import url('stylesheet.css');
+
+/* At least 4.5:1 contrast on dark popup and Quick Settings menu backgrounds. */
+.brightness-slider-badge-red {
+    color: #ffa8a8;
+}
+
+.brightness-slider-badge-green {
+    color: #69db7c;
+}
+
+.brightness-slider-badge-blue {
+    color: #99c1f1;
+}

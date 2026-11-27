@@ -1,0 +1,751 @@
+# Machine translation, not yet reviewed by a native speaker. Corrections are welcome.
+# Turkish translation of gnome-extension-brightness2@bruno.englert.gitlab.com.
+# Copyright (C) 2021 Bruno Englert
+# This file is distributed under the same license as the gnome-extension-brightness2@bruno.englert.gitlab.com package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-extension-brightness2@bruno.englert.gitlab.com\n"
+"Report-Msgid-Bugs-To: https://github.com/englertbruno/"
+"gnome_extension_ddp_brightness/issues\n"
+"PO-Revision-Date: 2026-11-25 18:54+0100\n"
+"Last-Translator: Machine translation\n"
+"Language-Team: tr\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Review-Status: machine\n"
+
+#: src/preferences/monitorSwitchesRow.js
+msgid "External monitors appear here after the extension detects them"
+msgstr "Dış monitörler, uzantı onları algıladıktan sonra burada görünür"
+
+#: src/preferences/monitorSwitchesRow.js
+msgid "No monitors detected yet"
+msgstr "Henüz monitör algılanmadı"
+
+#: src/preferences/preferencePages.js
+msgid "Add per-display controls for monitors that report contrast support"
+msgstr "Karşıtlık desteği bildiren her monitör için ayrı ayar ekle"
+
+#: src/preferences/preferencePages.js
+msgid "Add per-display red, green, and blue controls when supported"
+msgstr ""
+"Destekleniyorsa her ekran için ayrı kırmızı, yeşil ve mavi ayarları ekle"
+
+#. Translators: Quote the menu item as you translated it.
+#: src/preferences/preferencePages.js
+msgid "Add “Logs” to the brightness menu"
+msgstr "Parlaklık menüsüne “Günlükler” ögesini ekle"
+
+#: src/preferences/preferencePages.js
+msgid "Allow 0% Brightness"
+msgstr "%0 Parlaklığa İzin Ver"
+
+#. Translators: Keep the code in parentheses.
+#: src/preferences/preferencePages.js
+msgid "Alternative (0x6B)"
+msgstr "Alternatif (0x6B)"
+
+#: src/preferences/preferencePages.js
+msgid "Appearance"
+msgstr "Görünüm"
+
+#: src/preferences/preferencePages.js
+msgid "Automatic"
+msgstr "Kendiliğinden"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Automatic is recommended. It tries standard DDC/CI brightness (VCP 0x10), "
+"then alternative backlight control (VCP 0x6B)."
+msgstr ""
+"“Kendiliğinden” önerilir. Önce DDC/CI üzerinden standart parlaklık "
+"denetimini (VCP 0x10), ardından alternatif arka aydınlatma denetimini (VCP "
+"0x6B) dener."
+
+#: src/preferences/preferencePages.js
+msgid "Both shortcuts adjust all detected displays"
+msgstr "İki kısayol da algılanan tüm ekranları ayarlar"
+
+#: src/preferences/preferencePages.js
+msgid "Choose which external monitors the extension controls"
+msgstr "Uzantının hangi dış monitörleri denetleyeceğini seçin"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Contrast support could not be checked because no compatible external display "
+"was available. Connect a monitor, then turn this option off and on to retry."
+msgstr ""
+"Kullanılabilir uyumlu dış ekran olmadığından karşıtlık desteği "
+"denetlenemedi. Bir monitör bağlayın, ardından tekrar denemek için bu "
+"seçeneği kapatıp yeniden açın."
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Contrast support could not be checked. Turn this option off and on to retry."
+msgstr ""
+"Karşıtlık desteği denetlenemedi. Tekrar denemek için bu seçeneği kapatıp "
+"yeniden açın."
+
+#: src/preferences/preferencePages.js
+msgid "Control the built-in display alongside external monitors"
+msgstr "Yerleşik ekranı dış monitörlerle birlikte denetle"
+
+#: src/preferences/preferencePages.js
+msgid "Decrease brightness of all displays"
+msgstr "Tüm Ekranlarda Parlaklığı Azalt"
+
+#: src/preferences/preferencePages.js
+msgid "Detailed Logging"
+msgstr "Ayrıntılı Günlük Kaydı"
+
+#. Translators: The title of a section of the preferences.
+#. Translators: The title of the menu's display controls, beside the button that
+#. links the displays.
+#: src/preferences/preferencePages.js src/ui/menu/brightnessMenuView.js
+msgid "Displays"
+msgstr "Ekranlar"
+
+#: src/preferences/preferencePages.js
+msgid "External Monitors"
+msgstr "Dış Monitörler"
+
+#: src/preferences/preferencePages.js
+msgid "External monitor brightness method"
+msgstr "Dış Monitör Parlaklığını Ayarlama Yöntemi"
+
+#: src/preferences/preferencePages.js
+msgid "External monitor update delay (ms)"
+msgstr "Dış Monitör Güncelleme Gecikmesi (ms)"
+
+#: src/preferences/preferencePages.js
+msgid "Extra Controls"
+msgstr "Ek Ayarlar"
+
+#: src/preferences/preferencePages.js
+msgid "Extra ddcutil options (optional)"
+msgstr "Ek ddcutil Seçenekleri (İsteğe Bağlı)"
+
+#: src/preferences/preferencePages.js
+msgid "Include Built-In Display"
+msgstr "Yerleşik Ekranı Dahil Et"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Include ddcutil diagnostics in the troubleshooting log. They may contain "
+"monitor identifiers."
+msgstr ""
+"ddcutil tanılama iletilerini sorun giderme günlüğüne ekle. Bunlar monitör "
+"tanımlayıcıları içerebilir."
+
+#: src/preferences/preferencePages.js
+msgid "Increase brightness of all displays"
+msgstr "Tüm Ekranlarda Parlaklığı Artır"
+
+#: src/preferences/preferencePages.js
+msgid "Indicator location"
+msgstr "Belirteç Konumu"
+
+#: src/preferences/preferencePages.js
+msgid "Keyboard Shortcuts"
+msgstr "Klavye Kısayolları"
+
+#: src/preferences/preferencePages.js
+msgid "Keyboard and Mouse"
+msgstr "Klavye ve Fare"
+
+#: src/preferences/preferencePages.js
+msgid "Link Displays"
+msgstr "Parlaklığı Birlikte Ayarla"
+
+#. Translators: A menu item that opens the troubleshooting log.
+#: src/preferences/preferencePages.js src/ui/menu/brightnessMenuView.js
+msgid "Logs"
+msgstr "Günlükler"
+
+#: src/preferences/preferencePages.js
+msgid "Monitor Communication"
+msgstr "Monitör İletişimi"
+
+#: src/preferences/preferencePages.js
+msgid "Mouse Wheel"
+msgstr "Fare Tekerleği"
+
+#: src/preferences/preferencePages.js
+msgid "Mouse-wheel step (%)"
+msgstr "Fare Tekerleği Adımı (%)"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"No compatible RGB controls were available on the last check. Turn this "
+"option off and on to check again."
+msgstr ""
+"Son denetimde uyumlu RGB ayarı bulunamadı. Tekrar denetlemek için bu "
+"seçeneği kapatıp yeniden açın."
+
+#: src/preferences/preferencePages.js
+msgid ""
+"No compatible contrast controls were available on the last check. Turn this "
+"option off and on to check again."
+msgstr ""
+"Son denetimde uyumlu karşıtlık ayarı bulunamadı. Tekrar denetlemek için bu "
+"seçeneği kapatıp yeniden açın."
+
+#: src/preferences/preferencePages.js
+msgid "Percentage points changed per shortcut press"
+msgstr "Kısayola her basışta parlaklığın kaç yüzde puanı değişeceği"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Percentage points changed per wheel notch, on all displays. Touchpad "
+"scrolling is proportional."
+msgstr ""
+"Fare tekerleğinin her kademesinde tüm ekranlarda parlaklığın kaç yüzde puanı "
+"değişeceği. Dokunmatik yüzeyde parlaklık, kaydırma miktarıyla orantılı "
+"olarak değişir."
+
+#: src/preferences/preferencePages.js
+msgid "Query Sleeping Displays"
+msgstr "Uyku Kipindeki Ekranları Sorgula"
+
+#. Translators: Use the name that GNOME Shell's own translation gives
+#. Quick Settings.
+#: src/preferences/preferencePages.js
+msgid "Quick Settings"
+msgstr "Hızlı Ayarlar"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"RGB support could not be checked because no compatible external display was "
+"available. Connect a monitor, then turn this option off and on to retry."
+msgstr ""
+"Kullanılabilir uyumlu dış ekran olmadığından RGB desteği denetlenemedi. Bir "
+"monitör bağlayın, ardından tekrar denemek için bu seçeneği kapatıp yeniden "
+"açın."
+
+#: src/preferences/preferencePages.js
+msgid "RGB support could not be checked. Turn this option off and on to retry."
+msgstr ""
+"RGB desteği denetlenemedi. Tekrar denemek için bu seçeneği kapatıp yeniden "
+"açın."
+
+#: src/preferences/preferencePages.js
+msgid "Shortcut step (%)"
+msgstr "Kısayol Adımı (%)"
+
+#: src/preferences/preferencePages.js
+msgid "Show Contrast Controls"
+msgstr "Karşıtlık Ayarlarını Göster"
+
+#: src/preferences/preferencePages.js
+msgid "Show Log Menu Item"
+msgstr "Menüde Günlük Ögesini Göster"
+
+#: src/preferences/preferencePages.js
+msgid "Show On-Screen Feedback"
+msgstr "Geri Bildirimi Ekranda Göster"
+
+#: src/preferences/preferencePages.js
+msgid "Show Percentages"
+msgstr "Yüzdeleri Göster"
+
+#: src/preferences/preferencePages.js
+msgid "Show RGB Controls"
+msgstr "RGB Ayarlarını Göster"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Show a menu in the top bar, or brightness sliders and a menu tile in Quick "
+"Settings"
+msgstr ""
+"Üst çubukta bir menü ya da hızlı ayarlarda parlaklık kaydırıcıları ve bir "
+"menü kutucuğu göster"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Show extension feedback. GNOME may still show feedback for the built-in "
+"display."
+msgstr ""
+"Uzantının geri bildirimini göster. GNOME, yerleşik ekran için yine de geri "
+"bildirim gösterebilir."
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Show one slider for all displays instead of one for each. Contrast and RGB "
+"controls are hidden while displays are linked."
+msgstr ""
+"Her ekran için ayrı kaydırıcı yerine tüm ekranlar için tek kaydırıcı göster. "
+"Bu seçenek açıkken karşıtlık ve RGB ayarları gizlenir."
+
+#. Translators: The on-screen feedback is the popup that shows the level
+#. when brightness changes.
+#: src/preferences/preferencePages.js
+msgid "Show percentages beside sliders and in on-screen feedback"
+msgstr "Yüzdeleri kaydırıcıların yanında ve ekrandaki geri bildirimde göster"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Skip the power-state check and query every monitor. Enable only when a "
+"working monitor is missing."
+msgstr ""
+"Güç durumu denetimini atla ve her monitörü sorgula. Yalnızca çalışan bir "
+"monitör görünmüyorsa etkinleştirin."
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Some monitors turn the backlight off at 0% and may be difficult to recover"
+msgstr ""
+"Bazı monitörler %0’da arka aydınlatmayı kapatır ve bunları eski hâline "
+"getirmek zor olabilir"
+
+#. Translators: Keep the code in parentheses.
+#: src/preferences/preferencePages.js
+msgid "Standard (0x10)"
+msgstr "Standart (0x10)"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"The defaults work for most monitors. Change these only to diagnose "
+"compatibility or communication problems."
+msgstr ""
+"Öntanımlı değerler çoğu monitörde çalışır. Bunları yalnızca uyumluluk ya da "
+"iletişim sorunlarını tanılamak için değiştirin."
+
+#. Translators: Use the name that GNOME Shell's own translation gives
+#. the top bar.
+#: src/preferences/preferencePages.js
+msgid "Top bar"
+msgstr "Üst Çubuk"
+
+#: src/preferences/preferencePages.js
+msgid "Troubleshooting"
+msgstr "Sorun Giderme"
+
+#: src/preferences/preferencePages.js
+msgid ""
+"Wait after the latest control change before sending it to the monitor. "
+"Higher values combine rapid changes into fewer commands but feel less "
+"immediate."
+msgstr ""
+"Son ayar değişikliğinden sonra, değişiklik monitöre gönderilmeden önce "
+"beklenecek süre. Daha yüksek değerler hızlı değişiklikleri daha az komutta "
+"birleştirir ama tepki daha geç gelir."
+
+#. Translators: Keep “ddcutil”, the name of a program.
+#: src/preferences/preferencePages.js
+msgid "ddcutil executable (default: ddcutil)"
+msgstr "ddcutil Çalıştırılabilir Dosyası (Öntanımlı: ddcutil)"
+
+#: src/preferences/rowBinders.js
+msgid "Another shortcut of this extension already uses these keys"
+msgstr "Bu uzantının başka bir kısayolu bu tuşları zaten kullanıyor"
+
+#: src/preferences/rowBinders.js
+msgid ""
+"Invalid shell quoting. Close any open quotes or remove a trailing escape."
+msgstr ""
+"Geçersiz kabuk tırnaklaması. Açık tırnakları kapatın ya da sondaki kaçış "
+"karakterini kaldırın."
+
+#: src/preferences/shortcutWidget.js src/preferences/shortcutWidget.ui
+msgid "Enter the new shortcut"
+msgstr "Yeni kısayolu gir"
+
+#: src/preferences/shortcutWidget.js
+msgid "Reserved or invalid binding"
+msgstr "Ayrılmış ya da geçersiz kısayol"
+
+#: src/preferences/shortcutWidget.ui
+msgid "Change Shortcut"
+msgstr "Kısayolu değiştir"
+
+#: src/preferences/shortcutWidget.ui
+msgid "Clear Shortcut"
+msgstr "Kısayolu temizle"
+
+#. Shown in place of a keyboard shortcut when none is set.
+#: src/preferences/shortcutWidget.ui
+msgid "Disabled"
+msgstr "Devre dışı"
+
+#. Esc is the Escape key; name it as keyboards in your language label it.
+#: src/preferences/shortcutWidget.ui
+msgid "Press Esc to cancel"
+msgstr "İptal etmek için Esc’ye basın"
+
+#: src/preferences/shortcutWidget.ui
+msgid "Set Shortcut"
+msgstr "Kısayolu Ayarla"
+
+#: src/runtime/brightnessRuntime.js
+msgid "Another extension already registered a shortcut with the same name"
+msgstr "Başka bir uzantı aynı adlı bir kısayolu daha önce kaydetmiş"
+
+#: src/runtime/brightnessRuntime.js
+msgid "Could not register a brightness shortcut"
+msgstr "Parlaklık kısayolu kaydedilemedi"
+
+#: src/ui/brightnessMenuController.js
+msgid "Could not change monitor setting"
+msgstr "Monitör ayarı değiştirilemedi"
+
+#: src/ui/brightnessMenuController.js
+msgid "The display rejected the command"
+msgstr "Ekran komutu reddetti"
+
+#. Translators: A display's name and its brightness in the on-screen feedback,
+#. joined by a middle dot, such as “Dell · DP-1 · 70%”.
+#. Translators: A display's brand and where it is connected, joined by a middle dot, such
+#. as “Dell · DP-1”.
+#: src/ui/brightnessOsd.js src/ui/displayLabel.js
+#, javascript-format
+msgid "%1$s · %2$s"
+msgstr "%1$s · %2$s"
+
+#: src/ui/dialog/installDdcutilDialog.js src/ui/dialog/logDialog.js
+msgid "OK"
+msgstr "Tamam"
+
+#. Translators: Ctrl+C is the copy shortcut; name the keys as keyboards in your
+#. language label them.
+#: src/ui/dialog/installDdcutilDialog.js
+msgid "Select the text below and press Ctrl+C to copy it"
+msgstr "Kopyalamak için aşağıdaki metni seçin ve Ctrl+C’ye basın"
+
+#: src/ui/dialog/installDdcutilDialog.js
+msgid "ddcutil installation instructions"
+msgstr "ddcutil kurulum yönergeleri"
+
+#: src/ui/dialog/installInstructions.js
+msgid "1) Install ddcutil"
+msgstr "1) ddcutil’i kurun"
+
+#: src/ui/dialog/installInstructions.js
+msgid "2) Verify display access"
+msgstr "2) Ekran erişimini doğrulayın"
+
+#: src/ui/dialog/installInstructions.js
+msgid "3) Apply only the fixes indicated by the diagnostics"
+msgstr "3) Yalnızca tanılamanın gösterdiği düzeltmeleri uygulayın"
+
+#. Translators: Keep "i2c", extraGroups and the file name unchanged.
+#: src/ui/dialog/installInstructions.js
+msgid "Add \"i2c\" to your user's extraGroups in configuration.nix."
+msgstr ""
+"configuration.nix dosyasında kullanıcınızın extraGroups listesine \"i2c\" "
+"ekleyin."
+
+#. Translators: Keep pkgs.ddcutil, environment.systemPackages and the command after
+#. “run:” unchanged.
+#: src/ui/dialog/installInstructions.js
+msgid ""
+"Add pkgs.ddcutil to environment.systemPackages, then run: sudo nixos-rebuild "
+"switch"
+msgstr ""
+"pkgs.ddcutil paketini environment.systemPackages listesine ekleyin, ardından "
+"şunu çalıştırın: sudo nixos-rebuild switch"
+
+#. Translators: %s is the name of the Linux distribution.
+#: src/ui/dialog/installInstructions.js
+#, javascript-format
+msgid "Detected distro: %s"
+msgstr "Algılanan dağıtım: %s"
+
+#. Translators: Keep the address unchanged.
+#: src/ui/dialog/installInstructions.js
+msgid "For distro-specific help: https://www.ddcutil.com/i2c_permissions/"
+msgstr "Dağıtıma özel yardım için: https://www.ddcutil.com/i2c_permissions/"
+
+#. Translators: Keep “i2c-dev”, the name of a kernel module.
+#: src/ui/dialog/installInstructions.js
+msgid "If diagnostics report that i2c-dev is unavailable:"
+msgstr "Tanılama, i2c-dev modülünün kullanılamadığını bildirirse:"
+
+#. Translators: Keep “i2c”, the name of a user group, and “ddcutil”, the name of a
+#. program.
+#: src/ui/dialog/installInstructions.js
+msgid ""
+"If your distro uses the i2c group and ddcutil reports a permission error:"
+msgstr ""
+"Dağıtımınız i2c grubunu kullanıyorsa ve ddcutil izin hatası bildiriyorsa:"
+
+#. Translators: Keep ddcutil and the names of the package managers.
+#: src/ui/dialog/installInstructions.js
+msgid ""
+"Install ddcutil with your distro package manager (apt, dnf, pacman, zypper, "
+"…)."
+msgstr ""
+"ddcutil’i dağıtımınızın paket yöneticisiyle kurun (apt, dnf, pacman, zypper "
+"vb.)."
+
+#: src/ui/dialog/installInstructions.js
+msgid "Log out and back in, or reboot, if display access is still blocked."
+msgstr ""
+"Ekran erişimi hâlâ engelliyse oturumu kapatıp yeniden açın ya da bilgisayarı "
+"yeniden başlatın."
+
+#: src/ui/dialog/installInstructions.js
+msgid "Recent distro packages normally install the required udev rules."
+msgstr "Güncel dağıtım paketleri gerekli udev kurallarını genellikle kurar."
+
+#: src/ui/dialog/installInstructions.js
+msgid "Run the second command only if detection fails."
+msgstr "İkinci komutu yalnızca algılama başarısız olursa çalıştırın."
+
+#. Translators: Keep the command unchanged.
+#: src/ui/dialog/installInstructions.js
+msgid "Run: sudo nixos-rebuild switch"
+msgstr "Şunu çalıştırın: sudo nixos-rebuild switch"
+
+#. Translators: Keep the setting and the file name unchanged.
+#: src/ui/dialog/installInstructions.js
+msgid "Set hardware.i2c.enable = true in configuration.nix."
+msgstr ""
+"configuration.nix dosyasında şu ayarı yapın: hardware.i2c.enable = true"
+
+#: src/ui/dialog/installInstructions.js
+msgid "Then log out and back in."
+msgstr "Ardından oturumu kapatıp yeniden açın."
+
+#. Translators: Shown as the distribution when it has no name.
+#: src/ui/dialog/installInstructions.js
+msgid "Unknown"
+msgstr "Bilinmeyen"
+
+#: src/ui/dialog/logDialog.js
+msgid "Clear Log"
+msgstr "Günlüğü temizle"
+
+#: src/ui/dialog/logDialog.js
+msgid "Extension log text"
+msgstr "Uzantı günlüğü metni"
+
+#: src/ui/dialog/logDialog.js
+msgid "No log entries yet"
+msgstr "Henüz günlük kaydı yok"
+
+#. Translators: Ctrl+C is the copy shortcut; name the keys as keyboards in your
+#. language label them.
+#: src/ui/dialog/logDialog.js
+msgid ""
+"Select the log text and press Ctrl+C to copy it. Review monitor identifiers "
+"before sharing."
+msgstr ""
+"Kopyalamak için günlük metnini seçin ve Ctrl+C’ye basın. Paylaşmadan önce "
+"monitör tanımlayıcılarını gözden geçirin."
+
+#. Translators: The title of the extension's notifications, not the extension's name;
+#. translate it.
+#. Translators: The top bar button's name for screen readers, not the extension's name;
+#. translate it.
+#: src/ui/dialog/troubleshootingDialogManager.js
+#: src/ui/screenBrightnessPanelMenu.js
+msgid "Adjust Display Brightness"
+msgstr "Ekran Parlaklığını Ayarla"
+
+#. Translators: Keep the command in quotes unchanged.
+#: src/ui/dialog/troubleshootingDialogManager.js
+msgid "An extension action failed. Check \"journalctl /usr/bin/gnome-shell\"."
+msgstr ""
+"Bir uzantı eylemi başarısız oldu. Günlüğü görmek için “journalctl /usr/bin/"
+"gnome-shell” komutunu çalıştırın."
+
+#. Translators: A monitor name followed by where it is connected.
+#: src/ui/displayLabel.js
+#, javascript-format
+msgid "%1$s (%2$s)"
+msgstr "%1$s (%2$s)"
+
+#. Translators: The name of a laptop's screen or another built-in display, shown above its
+#. controls and in the on-screen feedback. Screen readers also read it as %s in
+#. “Brightness for %s”.
+#: src/ui/displayLabel.js
+msgid "Built-in display"
+msgstr "Yerleşik ekran"
+
+#. Translators: Where a monitor is connected when its connector is unknown; %s is the number
+#. of its I2C bus. Keep “I2C”.
+#: src/ui/displayLabel.js
+#, javascript-format
+msgid "I2C bus %s"
+msgstr "I2C veri yolu %s"
+
+#: src/ui/linkToggleButton.js
+msgid "Link displays"
+msgstr "Parlaklığı birlikte ayarla"
+
+#. Translators: The title of the slider that sets every display while they are
+#. linked.
+#: src/ui/menu/brightnessMenuView.js
+#: src/ui/quickSettings/quickSettingsSliders.js
+msgid "All displays"
+msgstr "Tüm ekranlar"
+
+#: src/ui/menu/brightnessMenuView.js
+msgid "All monitors are hidden in Settings"
+msgstr "Tüm monitörler ayarlarda gizlenmiş"
+
+#: src/ui/menu/brightnessMenuView.js
+#: src/ui/quickSettings/quickSettingsSliders.js
+msgid "Brightness for all displays"
+msgstr "Tüm ekranların parlaklığı"
+
+#: src/ui/menu/brightnessMenuView.js
+msgid "Could not detect monitors via ddcutil"
+msgstr "Monitörler ddcutil ile algılanamadı"
+
+#. Translators: %s is the error that ddcutil reported, in English.
+#: src/ui/menu/brightnessMenuView.js
+#, javascript-format
+msgid "Could not detect monitors: %s"
+msgstr "Monitörler algılanamadı: %s"
+
+#: src/ui/menu/brightnessMenuView.js
+msgid "Loading displays…"
+msgstr "Ekranlar yükleniyor…"
+
+#: src/ui/menu/brightnessMenuView.js
+msgid "No monitors detected"
+msgstr "Monitör algılanmadı"
+
+#: src/ui/menu/brightnessMenuView.js
+msgid "Reload Displays"
+msgstr "Ekran listesini yenile"
+
+#. Translators: A menu item that opens the extension's preferences.
+#: src/ui/menu/brightnessMenuView.js
+msgid "Settings"
+msgstr "Ayarlar"
+
+#. Translators: Keep “ddcutil”, the name of a program.
+#: src/ui/menu/brightnessMenuView.js
+msgid "ddcutil executable not found"
+msgstr "ddcutil çalıştırılabilir dosyası bulunamadı"
+
+#. Translators: A name for screen readers; %s is the display's accessible name, such as
+#. “DELL U2723QE (DP-1)”.
+#: src/ui/menu/sliderBuilder.js
+#, javascript-format
+msgid "Blue level for %s"
+msgstr "Mavi düzeyi: %s"
+
+#. Translators: A name for screen readers; %s is the display's accessible name, such as
+#. “DELL U2723QE (DP-1)”.
+#: src/ui/menu/sliderBuilder.js src/ui/quickSettings/quickSettingsSliders.js
+#, javascript-format
+msgid "Brightness for %s"
+msgstr "Parlaklık: %s"
+
+#. Translators: A name for screen readers; %s is the display's accessible name, such as
+#. “DELL U2723QE (DP-1)”.
+#: src/ui/menu/sliderBuilder.js
+#, javascript-format
+msgid "Contrast for %s"
+msgstr "Karşıtlık: %s"
+
+#. Translators: A name for screen readers; %s is the display's accessible name, such as
+#. “DELL U2723QE (DP-1)”.
+#: src/ui/menu/sliderBuilder.js
+#, javascript-format
+msgid "Green level for %s"
+msgstr "Yeşil düzeyi: %s"
+
+#. Translators: A name for screen readers; %s is the display's accessible name, such as
+#. “DELL U2723QE (DP-1)”.
+#: src/ui/menu/sliderBuilder.js
+#, javascript-format
+msgid "Red level for %s"
+msgstr "Kırmızı düzeyi: %s"
+
+#: src/ui/optionalControls.js
+msgid "Contrast controls unavailable"
+msgstr "Karşıtlık ayarları kullanılamıyor"
+
+#: src/ui/optionalControls.js
+msgid "Could not check RGB controls"
+msgstr "RGB ayarları denetlenemedi"
+
+#: src/ui/optionalControls.js
+msgid "Could not check contrast controls"
+msgstr "Karşıtlık ayarları denetlenemedi"
+
+#: src/ui/optionalControls.js
+msgid "Monitor controls could not be checked"
+msgstr "Monitör ayarları denetlenemedi"
+
+#: src/ui/optionalControls.js
+msgid "No compatible external display was available to check RGB controls"
+msgstr "RGB ayarlarını denetlemek için kullanılabilir uyumlu dış ekran yoktu"
+
+#: src/ui/optionalControls.js
+msgid "No compatible external display was available to check contrast controls"
+msgstr ""
+"Karşıtlık ayarlarını denetlemek için kullanılabilir uyumlu dış ekran yoktu"
+
+#: src/ui/optionalControls.js
+msgid "RGB controls unavailable"
+msgstr "RGB ayarları kullanılamıyor"
+
+#: src/ui/optionalControls.js
+msgid ""
+"The extension could not find compatible contrast controls on any detected "
+"monitor"
+msgstr ""
+"Uzantı, algılanan monitörlerin hiçbirinde uyumlu karşıtlık ayarı bulamadı"
+
+#: src/ui/optionalControls.js
+msgid ""
+"The extension could not find compatible red, green, or blue controls on any "
+"detected monitor"
+msgstr ""
+"Uzantı, algılanan monitörlerin hiçbirinde uyumlu kırmızı, yeşil ya da mavi "
+"ayarı bulamadı"
+
+#: src/ui/quickSettings/screenBrightnessSystemIndicator.js
+msgid "Display Brightness"
+msgstr "Ekran Parlaklığı"
+
+#. Translators: The subtitle of the Quick Settings tile.
+#: src/ui/quickSettings/screenBrightnessSystemIndicator.js
+msgid "Monitor controls"
+msgstr "Monitör ayarları"
+
+#. Translators: A level in percent, such as “70%”, beside a slider and in the on-screen
+#. feedback.
+#: src/ui/slider/formatPercent.js
+#, javascript-format
+msgid "%d%%"
+msgstr "%%%d"
+
+#~ msgid "Check the GNOME Shell log for details"
+#~ msgstr "Ayrıntılar için GNOME Kabuğu günlüğüne bakın"
+
+#~ msgid "Could not add the brightness controls to Quick Settings"
+#~ msgstr "Parlaklık ayarları hızlı ayarlara eklenemedi"
+
+#~ msgid "Could not add the brightness controls to the top bar"
+#~ msgstr "Parlaklık ayarları üst çubuğa eklenemedi"
+
+#~ msgid "No compatible brightness controls detected"
+#~ msgstr "Uyumlu parlaklık ayarı algılanmadı"
+
+#~ msgid "Selectable text"
+#~ msgstr "Seçilebilir metin"
+
+#~ msgid "Show Monitor Names"
+#~ msgstr "Monitör Adlarını Göster"
+
+#~ msgid ""
+#~ "Show each display's name on its controls and in the on-screen feedback"
+#~ msgstr ""
+#~ "Her ekranın adını kendi ayarlarında ve ekrandaki geri bildirimde göster"
+
+#~ msgid ""
+#~ "The existing indicator remains active. Check the GNOME Shell log for "
+#~ "details."
+#~ msgstr ""
+#~ "Var olan belirteç etkin kalıyor. Ayrıntılar için GNOME Kabuğu günlüğüne "
+#~ "bakın."
